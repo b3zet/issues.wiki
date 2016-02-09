@@ -1,1 +1,3 @@
-Welcome to the issues wiki!
+Team:
+
+Kjell Glenn Jordi Justin
