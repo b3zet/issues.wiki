@@ -1,4 +1,4 @@
-**# Opdrachten #1 verken testen met Q Edison:**
+*# Opdrachten #1 verken testen met Q Edison:*
 
 -Ontdek de Q Edison als prototyping platform
 wat kan hij zoal?
@@ -28,11 +28,7 @@ welke actuatoren? (efferent, outputs) hoe kan ik programmeren?
 -       Edware software
 -       EdComm kabel
  
-welke waarneembare gedragingen kan ik bij mijn doelgroep opwekken met de Q Edison? (Elke student ten minste 5)
-
-
-
-
+**welke waarneembare gedragingen kan ik bij mijn doelgroep opwekken met de Q Edison? (Elke student ten minste 5)**
 
 Glenn gedragingen doelgroep:
 Afschrikken
@@ -43,7 +39,7 @@ Enthousiasmeren
 
 Kjell gedragingen doelgroep:
 -	Hij kan zwarte lijnen lezen, hij lees en detecteert de lijn en zal de lijn dan vervolgens volgen.
--	
+
 Justin gedragingen doelgroep:
 
 -	Overweldigen
