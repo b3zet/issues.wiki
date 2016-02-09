@@ -1,4 +1,4 @@
-# Een backbone voor het opstellen van een gecontroleerd experiment, zoals vermeld in appendix C van de modulewijzer.
+## # Een backbone voor het opstellen van een gecontroleerd experiment, zoals vermeld in appendix C van de modulewijzer.
 
 Independent Variables - 'The cause'
 Dependent Variables - 'The effect'
