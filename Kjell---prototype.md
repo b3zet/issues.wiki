@@ -78,7 +78,8 @@ clap controlled driving (1)
 follow torch (1)
 avoid obstacles (1)
 
-_**wat zijn de beperkingen van de Q Edison?**_
+## wat zijn de beperkingen van de Q Edison?
+
 welke gedragingen kun je niet uitlokken met een Q Edison? Waarom niet? (elke student ten minste 5)
 
 Jordi:
