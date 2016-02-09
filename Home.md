@@ -1,3 +1,3 @@
 Team:
 
-Kjell Glenn Jordi Justin
+Kjell, Glenn, Jordi en Justin
