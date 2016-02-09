@@ -82,3 +82,37 @@ bounce in border (1)
 clap controlled driving (1)
 follow torch (1)
 avoid obstacles (1)
+
+wat zijn de beperkingen van de Q Edison?
+welke gedragingen kun je niet uitlokken met een Q Edison? Waarom niet? (elke student ten minste 5)
+Jordi:
+Emoties aanvoelen, daar is geen sensor voor. 
+Gezichtswaarnemingen kan hij niet vastleggen.
+Flexibel gedrag, hij doet wat er verteld wordt maar komt niet met eigen input. 
+Risico nemen, hij heeft geen inschattingsvermogen.
+Socialiseren, toont geen initiatief. 
+
+
+
+Glenn:
+Vliegen, het is geen drone
+Hij kan niet lopen want de Q Edison heeft alleen wielen
+Hij kan niet springen omdat hij geen hydraulics heeft
+Hij kan niet rollen of zich omdraaien (dit zou mogelijk zijn met hydraulics)
+Hij kan niet over ijs rijden (wielen zijn te glad)
+
+
+Kjell:
+3d objecten + keuzes maken
+hij kan niet zwemmen
+hij kan niet van grote hoogtes vallen
+hij kan geen schade detecteren, hij heeft geen sensor
+
+
+Justin:
+Reproduceren. Hij kan zich zelf niet namaken
+Stroom genereren. Er zit geen generator op.
+Printen. Geen inkt
+Bellen. Telecom chip?
+Met elkaar communiceren. Er is geen vorm hoe we met elkaar kunnen communiceren.
+
