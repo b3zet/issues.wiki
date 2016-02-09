@@ -1,4 +1,4 @@
-*# Opdrachten #1 verken testen met Q Edison:*
+***# Opdrachten #1 verken testen met Q Edison:***
 
 -Ontdek de Q Edison als prototyping platform
 wat kan hij zoal?
