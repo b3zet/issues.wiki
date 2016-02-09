@@ -1,4 +1,4 @@
-#1 Ontdek de Q Edison als prototyping platform
+## Ontdek de Q Edison als prototyping platform
 
 wat kan hij zoal?
 -       Rijden
@@ -28,11 +28,6 @@ welke actuatoren? (efferent, outputs) hoe kan ik programmeren?
 -       EdComm kabel
  
 welke waarneembare gedragingen kan ik bij mijn doelgroep opwekken met de Q Edison? (Elke student ten minste 5)
-
-
-
-
-
 Glenn gedragingen doelgroep:
 Afschrikken
 Lachen
@@ -83,16 +78,15 @@ clap controlled driving (1)
 follow torch (1)
 avoid obstacles (1)
 
-wat zijn de beperkingen van de Q Edison?
+_**wat zijn de beperkingen van de Q Edison?**_
 welke gedragingen kun je niet uitlokken met een Q Edison? Waarom niet? (elke student ten minste 5)
+
 Jordi:
 Emoties aanvoelen, daar is geen sensor voor. 
 Gezichtswaarnemingen kan hij niet vastleggen.
 Flexibel gedrag, hij doet wat er verteld wordt maar komt niet met eigen input. 
 Risico nemen, hij heeft geen inschattingsvermogen.
 Socialiseren, toont geen initiatief. 
-
-
 
 Glenn:
 Vliegen, het is geen drone
@@ -101,13 +95,11 @@ Hij kan niet springen omdat hij geen hydraulics heeft
 Hij kan niet rollen of zich omdraaien (dit zou mogelijk zijn met hydraulics)
 Hij kan niet over ijs rijden (wielen zijn te glad)
 
-
 Kjell:
 3d objecten + keuzes maken
 hij kan niet zwemmen
 hij kan niet van grote hoogtes vallen
 hij kan geen schade detecteren, hij heeft geen sensor
-
 
 Justin:
 Reproduceren. Hij kan zich zelf niet namaken
