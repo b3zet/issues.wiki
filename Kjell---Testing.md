@@ -6,7 +6,7 @@ Controlled Variables - 'Constants'
 
 Een Controlled Experiment moet altijd een fair test zijn.
 
-_Mijn testprobleem:_ Tijd nemen om te eten / ga ik douchen of een schooldag.
+**_Mijn testprobleem:_** Tijd nemen om te eten / ga ik douchen of een schooldag.
 Independent Variables - 
 Dependent Variables - tijd van slapen gaan, hoevaak ik al heb gedouched
 Controlled Variables - Wekker gaat om dezelfde tijd, slaap altijd thuis, 
