@@ -68,3 +68,7 @@ Hij kan niet lopen want de Q Edison heeft alleen wielen
 Hij kan niet springen omdat hij geen hydraulics heeft
 Hij kan niet rollen of zich omdraaien (dit zou mogelijk zijn met hydraulics)
 Hij kan niet over ijs rijden (wielen zijn te glad)
+
+**Reflectie prototype opdracht 1 en 2:**
+
+Tijdens deze 2 opdrachten heb ik de mogelijkheden geleerd van de Q Edison als prototype platform. Bij het begin van de opdracht had ik nog niet een beeld van de mogelijkheden en wat dit voor toegevoegde waarde kon hebben, maar nu weet ik dat ik bijvoorbeeld de geluidssensor en infrarood sensor
