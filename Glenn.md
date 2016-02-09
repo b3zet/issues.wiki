@@ -30,35 +30,16 @@ welke actuatoren? (efferent, outputs) hoe kan ik programmeren?
  
 **welke waarneembare gedragingen kan ik bij mijn doelgroep opwekken met de Q Edison? (Elke student ten minste 5)**
 
-Glenn gedragingen doelgroep:
+**Glenn gedragingen doelgroep:**
 Afschrikken
 Lachen
 Verbazen
 Hinderen
 Enthousiasmeren
 
-Kjell gedragingen doelgroep:
--	Hij kan zwarte lijnen lezen, hij lees en detecteert de lijn en zal de lijn dan vervolgens volgen.
-
-Justin gedragingen doelgroep:
-
--	Overweldigen
--	Genieten
--	Leren
--	Speels
--	Nieuwsgierigheid
-
-Jordi gedragingen doelgroep:
-welke zintuigen en actuatoren (inputs, outputs, efferent, afferente stromen) kan ik bij mijn doelgroep aanspreken met een Q Edison?
-Ruiken
-Horen  (praten)
-Zien
-Voelen
-Geluid maken
-Lezen
-
 Definition of done
 lijst van inputs en outputs van de Q Edison
+
 infrarood sensor
 lichtsensor
 geluidsensor
@@ -81,7 +62,7 @@ avoid obstacles (1)
 wat zijn de beperkingen van de Q Edison?
 welke gedragingen kun je niet uitlokken met een Q Edison? Waarom niet? (elke student ten minste 5)
 
-Glenn:
+**Glenn:**
 Vliegen, het is geen drone
 Hij kan niet lopen want de Q Edison heeft alleen wielen
 Hij kan niet springen omdat hij geen hydraulics heeft
