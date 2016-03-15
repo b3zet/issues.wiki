@@ -31,11 +31,11 @@ welke actuatoren? (efferent, outputs) hoe kan ik programmeren?
 **welke waarneembare gedragingen kan ik bij mijn doelgroep opwekken met de Q Edison? (Elke student ten minste 5)**
 
 **Glenn gedragingen doelgroep:**
-Afschrikken
-Lachen
-Verbazen
-Hinderen
-Enthousiasmeren
+-       Afschrikken
+-       Lachen
+-       Verbazen
+-       Hinderen
+-       Enthousiasmeren
 
 Definition of done
 lijst van inputs en outputs van de Q Edison
