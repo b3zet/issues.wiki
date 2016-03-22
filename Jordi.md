@@ -139,3 +139,8 @@ Vrijgezellen Millenials die frequent op een date gaan.
 * Ben je wel eens weggelopen tijdens een date? zo ja, waarom?			C
 * Kun je een succesvolle date beschrijven? / Wat maakt een date succesvol? 	C
 
+
+##### Flows voor de testcase
+
+[Flows](https://drive.google.com/open?id=0B9U5y-narsNnZi1jTEFtUW84OWs)
+
