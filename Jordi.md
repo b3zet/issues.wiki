@@ -148,6 +148,9 @@ We hebben besloten om nog geen conclusie te trekken voor de testcase, omdat we e
 
 ## Week 2
 
+> Deze week heb ik Raul ondersteunt als begeleider bij de excursie naar Maastricht voor eerstejaars studenten. Aan de hand van de gemaakte resultaten van mijn team zal ik alsnog proberen om een kritische reflectie te schrijven. Ik hoop dat dit verder niet van invloed is op de beoordeling ;)
+
+
 #### Prototype
 
 #### Testen
