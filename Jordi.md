@@ -1,8 +1,8 @@
-# Week 1
+### Week 1
 
-## Prototype
+#### Prototype
 
-### Opdracht 1: welke zintuigen en actuatoren (inputs, outputs, efferent, afferente stromen) kan ik bij mijn doelgroep aanspreken met een Q Edison?
+##### Opdracht 1: welke zintuigen en actuatoren (inputs, outputs, efferent, afferente stromen) kan ik bij mijn doelgroep aanspreken met een Q Edison?
 * Ruiken
 * Horen  (praten)
 * Zien
@@ -11,7 +11,7 @@
 * Lezen
 
 
-### Opdracht 2: wat zijn de beperkingen van de Q Edison? Noem er 5.
+##### Opdracht 2: wat zijn de beperkingen van de Q Edison? Noem er 5.
 * Emoties aanvoelen, daar is geen sensor voor. 
 * Gezichtswaarnemingen kan hij niet vastleggen.
 * Flexibel gedrag, hij doet wat er verteld wordt maar komt niet met eigen input. 
