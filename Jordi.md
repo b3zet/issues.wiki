@@ -160,7 +160,7 @@ We hebben besloten om nog geen conclusie te trekken voor de testcase, omdat we e
 #### Ontwerpen
 
 ## Week 3
-
+> ### In week 2 heeft mijn team een aantal knopen moeten doorhakken. De probleemstelling van "drankje in de bar --> erotische thuissessie" is vervallen doordat het vrij lastig was om een gecontroleerd experiment hiervoor op te zetten. De nieuwe probleemstelling waarmee we verder gaan is: wakker worden - geen ontbijt.
 
 #### Prototype
 
