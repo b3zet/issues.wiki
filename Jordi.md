@@ -1,4 +1,4 @@
-### Week 1
+## Week 1
 
 #### Prototype
 
@@ -144,3 +144,14 @@ Vrijgezellen Millenials die frequent op een date gaan.
 
 [Flows](https://drive.google.com/open?id=0B9U5y-narsNnZi1jTEFtUW84OWs)
 
+We hebben besloten om nog geen conclusie te trekken voor de testcase, omdat we eerst de cases willen voorleggen aan de rest van ons team voordat we er mee verder gaan. 
+
+## Week 2
+
+#### Prototype
+
+#### Testen
+
+#### Analyse
+
+#### Ontwerpen
