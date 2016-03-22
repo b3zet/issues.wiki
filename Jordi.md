@@ -158,3 +158,44 @@ We hebben besloten om nog geen conclusie te trekken voor de testcase, omdat we e
 #### Analyse
 
 #### Ontwerpen
+
+## Week 3
+
+
+#### Prototype
+
+#### Testen
+
+#### Analyse
+
+#### Ontwerpen
+
+## Week 4
+
+> #VACANTIONEN
+
+## Week 5
+
+#### Prototype
+
+#### Testen
+
+#### Analyse
+
+#### Ontwerpen
+
+## Week 6
+
+#### Reflectie
+
+## Week 7
+
+#### Reflectie
+
+## Week 8
+
+#### Reflectie
+
+
+
+
