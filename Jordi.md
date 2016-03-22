@@ -83,7 +83,7 @@ Deze video toont een autonome drone. Dit houdt in dat hij op basis van zijn waar
 
 #### Ontwerpen
 
-#####20 problematische overgangen
+##### 20 problematische overgangen
 * Simpele (ongezonde) maaltijd klaarmaken - 		gezonde maaltijd koken
 * Bank zitten - 					fitnessen
 * Bank zitten - 					schoonmaken
@@ -98,12 +98,23 @@ Deze video toont een autonome drone. Dit houdt in dat hij op basis van zijn waar
 * Stress	-					Relaxed
 * Als een hermietkreeft leven -				Sociaal leven
 * Roker	-						Geen roker
-* Belastingschuld					Geen belastingschuld
-* Ranja drinken 					Bier drinken
-* Geen muziek						Muziek luisteren
-* Somber leven 					        Blij leven
-* Super Saiyen 1 					Super Saiyen 2
-* Date in de bar					Erotieke thuissessie	
+* Belastingschuld -					Geen belastingschuld
+* Ranja drinken -					Bier drinken
+* Geen muziek	-					Muziek luisteren
+* Somber leven -					        Blij leven
+* Super Saiyen 1 -					Super Saiyen 2
+* Date in de bar -					Erotieke thuissessie
+
+##### Convergeren
+Onze aanpak was om van ieder teamlid 4 items te selecteren (door te markeren) die ons interessant leek om te onderzoeken. Vervolgens hebben we de 12 geselecteerde items besproken, waarna ieder een keuze moest maken uit de lijst van een ander. Hierdoor hadden we nog 3 items over, waarna vervolgens onze keuze is gevallen op:
+** Date in de bar --> Erotieke thuissessie (meisje mee naar huis). **
+
+###### Waarom hebben we hier voor gekozen?
+1. Wij zijn niet bang voor een uitdaging. 
+2. We konden ons al visualiseren hoe het prototype er ongeveer uit zou gaan zien. 
+
+###### Doelgroep
+Vrijgezellen Millenials die frequent op een date gaan.
 
 ##### 20 vragen aan de doelgroep
 
