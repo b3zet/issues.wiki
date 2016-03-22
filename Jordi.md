@@ -18,7 +18,7 @@
 * Risico nemen, hij heeft geen inschattingsvermogen.
 * Socialiseren, toont geen initiatief. 
 
-### Reflectie
+##### Reflectie
 
 Vandaag hebben we kennis gemaakt met Q Edison. Dit kleine apparaatje bezit een aantal sensoren waardoor het o.a. mogelijk is om lijnen of licht te volgen en te reageren op geluid. 
 De Q Edison kunnen we verschillende programma’s toewijzen of zelf programmeren.
