@@ -2,7 +2,7 @@
 * Kjell
 * Glenn
 * Annop
-* Jordi Lakerveld 0834527
+* [Jordi Lakerveld 0834527](https://github.com/b3zet/issues/wiki/Jordi-Lakerveld-(Individueel-verslag))
 
 
 ### Week 1
