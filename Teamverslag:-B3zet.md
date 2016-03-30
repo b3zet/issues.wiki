@@ -1,5 +1,5 @@
 #### Teamleden
-* Kjell
+* [Kjell Willemstein 0874575]()
 * Glenn
 * Annop
 * [Jordi Lakerveld 0834527](https://github.com/b3zet/issues/wiki/Jordi-Lakerveld-(Individueel-verslag))
@@ -335,6 +335,8 @@ De categorieeën die wij bedacht hebben voor het prototype zijn:
 Elke categorie krijgt een eigen kleur voor de legenda. In de timer van week4, was de timer zelf  ook alleen te zien in de console, waarbij nu in het nieuwe prototype we groene leds hebben gebruikt ter indicatie. De nieuwe fysieke feedback op de timer, geeft de student structuur en een gevoel van tijd. Ook begint de timer nu pas te lopen als de druksensor (de snooze knop op de wekker) ingedrukt is. De timer begint te lopen en telt af. De groene ledjes gaan één voor één uit. Als de tijd echt om is, dan zal het rode ledje gaan knipperen.
 
 Na enige tijd is de bedoeling dat de arduino dus weet (door verschillende sensoren), wat het ritme is van de student, welke taken hij doet. Als de tijd om is, om zelfs voordat de tijd om is, zal de arduino van taak/ categorie wisselen (wissel van rgb kleur + timer begint opnieuw). Als uitbreiding kan de arduino dus ook leren wat het rooster is en de reistijd van de student. Dmv de api van het OV en van het schoolrooster, kan hij de informatie ophalen en hierop inspelen. Het kan de perfecte structuur gaan creeëren voor de student.
+
+![prototype #1](http://i.imgur.com/6aOe3jI.jpg)
  
 #####Glanceability
 The goal here is lighten the cognitive load and support fast decision making. Unnecessary details are eliminated.
@@ -376,3 +378,5 @@ Het is de bedoeling dat ons concept / product aanvaard wordt door onze doelgroep
 Voor de expositie van ons concept en prototype is het belangrijk dat ons product er netjes uitziet. De inhoud is goed, maar hoe zit het met het uiterlijk. Kunnen wij het aantrekkelijk maken voor studenten. Hoe komen de lampjes het beste naar voren en hoe is de legenda het duidelijkst?
 
 Om dit te testen leek het ons een slim plan om even snel een paper prototype te maken. Dit paper prototype is een behuizing van het door ons gemaakte prototype. De hierboven al genoemde veranderingen en inzichten zullen de basis zijn. De behuizing moet niet afleidend zijn en dus effen van kleur. Om de categorieën duidelijk weer te geven, is de legenda noodzakelijk. De legenda wordt als geheugensteun gebruikt en is dus geen prioriteit voor de gebruiker! Dit is belangrijk om mee te nemen, want dit betekent, dat deze niet hoeft op te vallen, maar wel aanwezig moet zijn. De timer zelf met de groene ledjes zal bovenaan te vinden zijn, onder elkaar. Het uiteindelijke paper prototype is hieronder te aanschouwen:
+
+![paper prototype #1](http://i.imgur.com/6aOe3jI.jpg)
