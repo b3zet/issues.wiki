@@ -322,6 +322,7 @@ De huidige situatie is dat het lastig is om je date zover te krijgen om mee naar
 ### Week 5
 
 > ### VOOR WEEK 5 ZIJN ER VEEL INDIVIDUELE OPDRACHTEN, VANDAAR DE ALGEMENE REFLECTIE
+
 In week 4 hebben wij een arduino prototype gemaakt. Zodra de arduino aan is, gaat er een timer lopen. Deze timer houd het aantal seconden en minuten bij. De timer stopt als de druksensor ingedrukt is. Het prototype werkt goed, maar de sensoren zijn niet 100% werkend en ons concept is een stuk uitgebreider (zie concept). Om ons prototype uit te breiden willen we de druksensor gebruiker als input, de timer als effect op de input en een fysieke feedback in bouwen. Voor de gebruiker (student) om te weten waar de timer over gaat, moet hij een legenda of indicatie hebben. Voor ons prototype willen we dit doen, door een rgb led te gebruiken. De rgb-led zal verschillende kleuren krijgen waardoor de gebruiker weet met welke categorie hij te maken heeft.
 
 De categorieeën die wij bedacht hebben voor het prototype zijn:
@@ -330,3 +331,48 @@ De categorieeën die wij bedacht hebben voor het prototype zijn:
 * Sport
 * Werk
 * Verjaardagen
+
+Elke categorie krijgt een eigen kleur voor de legenda. In de timer van week4, was de timer zelf  ook alleen te zien in de console, waarbij nu in het nieuwe prototype we groene leds hebben gebruikt ter indicatie. De nieuwe fysieke feedback op de timer, geeft de student structuur en een gevoel van tijd. Ook begint de timer nu pas te lopen als de druksensor (de snooze knop op de wekker) ingedrukt is. De timer begint te lopen en telt af. De groene ledjes gaan één voor één uit. Als de tijd echt om is, dan zal het rode ledje gaan knipperen.
+
+Na enige tijd is de bedoeling dat de arduino dus weet (door verschillende sensoren), wat het ritme is van de student, welke taken hij doet. Als de tijd om is, om zelfs voordat de tijd om is, zal de arduino van taak/ categorie wisselen (wissel van rgb kleur + timer begint opnieuw). Als uitbreiding kan de arduino dus ook leren wat het rooster is en de reistijd van de student. Dmv de api van het OV en van het schoolrooster, kan hij de informatie ophalen en hierop inspelen. Het kan de perfecte structuur gaan creeëren voor de student.
+ 
+#####Glanceability
+The goal here is lighten the cognitive load and support fast decision making. Unnecessary details are eliminated.
+ 
+Het concept bevat een rgb lampje met categorieeën. De kleur komt overeen met een onderwerp. De student kan zelf deze link leggen, maar het is misschien makkelijk om het lampje naast een legenda te plaatsen. Zo hoeft de gebruiker niet meer na te denken en ziet hij meteen
+ 
+#####Gesturability
+Enchanted objects are meant to be handled and held. Physical interactions are incorporated into the object’s function.
+ 
+Het prototype moet geactiveerd worden voor de timer om te kunnen starten. Op dit moment begint de timer automatisch, maar zonder input. Hoe weet de arduino dan of de student wakker is? Het is hierbij van belang dat de input dus de student zelf is. Hij moet de arduino timer activeren. Een simpele toepassing hiervan kan dus de snooze knop op een wekker zijn . De arduino weet later ook automatisch als de gebruiker aan een ander taak werkt, want het neemt tijd en bewustzijn van de student om telkens handmatig dit aan te geven. Dat zou ons concept belemmeren.
+ 
+#####Affordability
+Because they do not attempt to squeeze multi-functional capabilities into a small space, enchanted objects are affordable. They are mostly single purpose and do not need to be designed for hundreds of use cases.
+ 
+Een concept om de arduino zo goedkoop mogelijk te houden is door gebruik te maken van de data van een mobiel van de gebruiker. De arduino staat thuis als een soort server, de data die hij verkrijgt wordt doorgestuurd via een mobiel. Deze neemt hij toch altijd mee, via gps en informatie overdrachten (download en upload) kan de arduino dingen afleiden.
+ 
+#####Wearability
+Enchanted objects allow technology to escape the prison of the “black slab.” We can carry, embed, and wear technology within and around us.
+ 
+Bijna elk elektronisch apparaat houd data bij over het gebruik. Maar ook analoge data via sensoren is een manier om data te vergaren. Het is interessant om de combo te gebruiken. De sensoren houden data bij met temperatuur en het gevoel dat ze daarbij krijgen. Ze leren een gebruiker kennen. De digitale data, leert de gebruiker kennen op level van interesses en niveau van leren.
+ 
+#####Indestructability
+Because they are meant for every day use and many are tools, enchanted objects are not as fragile as our screens and delicate multi-function processor devices.
+ 
+Het concept bied structuur, de student kan zijn verantwoordelijkheid verschuiven naar de LedTheWay. Het gevoel van structuur kan niet kapot en de student zal dit idee omarmen.
+ 
+#####Usability
+Since they are not screens, the interface can be far simpler. Many objects waiting to be enchanted are already in use in our lives. When enchanted with the right measure of technology, they will not need excessive explanation.
+ 
+De gehele interactie heeft geen uitleg nodig. De snooze knop zorgt dat er een timer start. De student heeft zelf niet meer informatie nodig, alleen dat hij bewust is over zijn taken. Hij wil douchen en weet dus altijd hoe lang hij nog heeft. De arduino is dan ook uit te breiden met temperatuur sensor of luchtvochtigheid. Zelfs met een speaker die laat weten wanneer hij de douch uit moet of wanneer het tijdsvak voor de categorie over is.
+ 
+#####Loveability
+As we handle and bring enchanted objects into our lives, they will find a special place in our daily activities and personal narratives. They will be used and worn. The impersonal black slabs will make room for the next generation of super powers that infuse our daily routine.
+ 
+Het is de bedoeling dat ons concept / product aanvaard wordt door onze doelgroep. (In dit geval de student). Kijkend naar de afgelopen jaren en de evolutie van de student, veranderen wij niet zo heel veel. De student heeft geen of weinig gevoel van verantwoordelijkheid en er mist een mate aan structuur. Deze inzichten zijn al jaren waar en we verwachten dat dat de komende jaren nog wel zo zal blijven.  Ons concept speelt in op het structuur en zal de student dus ook bewust laten maken, dat door structuur hij meer tijd heeft en rustiger kan zijn in zijn hoofd.
+
+#####Paper prototype
+
+Voor de expositie van ons concept en prototype is het belangrijk dat ons product er netjes uitziet. De inhoud is goed, maar hoe zit het met het uiterlijk. Kunnen wij het aantrekkelijk maken voor studenten. Hoe komen de lampjes het beste naar voren en hoe is de legenda het duidelijkst?
+
+Om dit te testen leek het ons een slim plan om even snel een paper prototype te maken. Dit paper prototype is een behuizing van het door ons gemaakte prototype. De hierboven al genoemde veranderingen en inzichten zullen de basis zijn. De behuizing moet niet afleidend zijn en dus effen van kleur. Om de categorieën duidelijk weer te geven, is de legenda noodzakelijk. De legenda wordt als geheugensteun gebruikt en is dus geen prioriteit voor de gebruiker! Dit is belangrijk om mee te nemen, want dit betekent, dat deze niet hoeft op te vallen, maar wel aanwezig moet zijn. De timer zelf met de groene ledjes zal bovenaan te vinden zijn, onder elkaar. Het uiteindelijke paper prototype is hieronder te aanschouwen:
