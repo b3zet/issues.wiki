@@ -75,6 +75,38 @@ Zoals eerder genoemd bevat de Q-edison twee zintuigen: zien en horen. Door midde
 
 ##### Test
 
+###### Gecontroleerd experiment.
+Een gecontroleerd experiment bestaat uit een:
+* independent variable
+* dependant variabel
+* constant variabel
+
+De independent variabele (IV) is de variabele die de rol van ‘oorzaak’ binnen het experiment neemt. Deze variabele kun je uit je hypothese halen. Voorbeeld hypothese: Hoe meer water een plant krijgt hoe sneller hij groeit. In dit geval is de hoeveelheid water de IV. 
+
+De dependant variabele (DV) is de variabele die de rol van ‘effect’ binnen het experiment neemt. I.a.w. wat gaat er reageren als de IV veranderd. In het geval van het toevoegen van meer water wordt de plant langer. In dit geval is de DV de lengte van de plant want die veranderd door de IV. 
+
+De constant variabele (CV) is de variabele die afhankelijk is van de omgeving e.d. In het geval dat je vier plantjes kiest om mee te experimenteren moet je jezelf afvragen welke omgevingsfactoren er nog meer kunnen afspelen die voor alle vier de planten geldt. bijvoorbeeld: De planten worden in een kas geplaatst met een temperatuur van 21 graden en worden 6 uur per dag onder kunstmatig licht gehouden. 
+
+Door alle variabele in kaart te brengen kun je het experiment afbakenen waardoor je meer controle hebt over het experiment. Deze drie variabelen vormen een ‘fair experiment’. 
+
+###### Facts.
+Feiten zijn stukken informatie die meetbaar zijn. Hier komt een stuk eigen kennis bij kijken. 
+
+###### Hypothese.
+Een aanname in de vorm van een vraagstelling. 
+
+Vandaag hebben we de basis van een gecontroleerd experiment geleerd. Doordat we nu kennis hebben gemaakt met de structuur van een gecontroleerd experiment kunnen we het gaan toepassen. Tijdens de testfase hebben we een experiment ontworpen met de Q-edison. We hebben uitgezocht hoe het komt dat de ene Q-edison sneller is dan de andere. Allereerst hebben we de Q-edisons gemarkeerd met een letter (A/B). Beide Q-edisons werden gestart vanaf de startlijn. Het startsein: een tik met een pen tussen de twee Q-edisons, zorgde ervoor dat ze tegelijk startte. Hier begonnen we ons meteen al af te vragen of beide sensoren wel even goed zouden werken (IV). De dependent variabele bij dit experiment zijn tijd en de afstand. 
+
+De hypothese die wij bij dit experiment hebben vastgesteld was:
+_De snelheid van een Q-edison is afhankelijk van de hoeveelheid energie in de batterijen._ 
+
+Om andere factoren uit te sluiten hebben we getest of de wielen van invloed waren op de snelheid van de Q-edisons. Dit bleek achteraf niet zo te zijn. Nadat we de batterijen hadden verwisseld werd onze hypothese bevestigd. Om het zeker te weten hebben we de batterijen twee keer verwisseld. 
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/90uw8GkzN4E" frameborder="0" allowfullscreen></iframe>
+
+
+Het opstellen van de backbone van ons eigen experiment heb ik nog niet gedaan. Ik vind dat ik met de bovenstaande test al heb bewezen dat ik begrijp wat een gecontroleerd experiment inhoudt. Bij het opstellen van de backbone moest je al een onderwerp kiezen. Voor mij was dit nog niet het juiste moment om een onderwerp te kiezen doordat ik me er niet voldoende in heb kunnen verdiepen. Indien we de ontwerp fase eerder hadden gehad had ik de backbone vrij gemakkelijk kunnen opzetten.
+
 
 ##### Analyse
 
