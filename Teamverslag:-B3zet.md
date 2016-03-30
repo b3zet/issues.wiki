@@ -110,7 +110,7 @@ Test 1: http://youtu.be/90uw8GkzN4E
 Test 2: http://youtu.be/ILrO5xNCk_Q
 
 ###### Visueel in kaart brengen van de begrippen
-![begrippen](https://drive.google.com/file/d/0B9U5y-narsNncVBoSlhhLWwxVGM/view)
+![begrippen](http://i.imgur.com/ND4J2V0.jpg)
 
 ##### Analyse
 
