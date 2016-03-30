@@ -336,7 +336,7 @@ Elke categorie krijgt een eigen kleur voor de legenda. In de timer van week4, wa
 
 Na enige tijd is de bedoeling dat de arduino dus weet (door verschillende sensoren), wat het ritme is van de student, welke taken hij doet. Als de tijd om is, om zelfs voordat de tijd om is, zal de arduino van taak/ categorie wisselen (wissel van rgb kleur + timer begint opnieuw). Als uitbreiding kan de arduino dus ook leren wat het rooster is en de reistijd van de student. Dmv de api van het OV en van het schoolrooster, kan hij de informatie ophalen en hierop inspelen. Het kan de perfecte structuur gaan creeëren voor de student.
 
-![prototype #1](http://imgur.com/Fw8eFF7)
+![prototype #1](http://i.imgur.com/Fw8eFF7.jpg)
  
 #####Glanceability
 The goal here is lighten the cognitive load and support fast decision making. Unnecessary details are eliminated.
@@ -379,5 +379,5 @@ Voor de expositie van ons concept en prototype is het belangrijk dat ons product
 
 Om dit te testen leek het ons een slim plan om even snel een paper prototype te maken. Dit paper prototype is een behuizing van het door ons gemaakte prototype. De hierboven al genoemde veranderingen en inzichten zullen de basis zijn. De behuizing moet niet afleidend zijn en dus effen van kleur. Om de categorieën duidelijk weer te geven, is de legenda noodzakelijk. De legenda wordt als geheugensteun gebruikt en is dus geen prioriteit voor de gebruiker! Dit is belangrijk om mee te nemen, want dit betekent, dat deze niet hoeft op te vallen, maar wel aanwezig moet zijn. De timer zelf met de groene ledjes zal bovenaan te vinden zijn, onder elkaar. Het uiteindelijke paper prototype is hieronder te aanschouwen:
 
-![paper prototype #1](http://imgur.com/AREEjV3)
-![paper prototype #2](http://imgur.com/4Ql0rLn)
+![paper prototype #1](http://i.imgur.com/AREEjV3.jpg)
+![paper prototype #2](http://i.imgur.com/4Ql0rLn.jpg)
