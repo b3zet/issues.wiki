@@ -8,7 +8,47 @@
 ### Week 1
 
 
-##### Prototype
+##### Prototype: werken testen met Q Edison
+
+###### Wat kan hij zoal?
+De Q-edison is in staat om te reageren op licht en geluid, het volgen van lijnen en het vermijden van obstakels. 
+
+###### Welke zintuigen heeft een Q Edison (afferent, inputs)
+horen en zien.
+
+###### Welke actuatoren? (efferent, outputs)
+* Infrarood sensor
+* Lichtsensor
+* Geluidsensor
+* Rijden (wielen draaien)
+* Anticiperen en reageren
+
+##### Hoe kan ik programmeren?
+Er zijn een aantal voorgeprogrammeerde codes beschikbaar in de vorm van een barcode. De Q-edison is in staat om deze barcodes in te lezen waardoor het programma wordt ingeladen. Ook is er software aanwezig waarmee je je eigen code kunt schrijven. Door de Q-edison met een kabel te koppelen aan de computer wordt het programma ingeladen.
+
+##### Lijst van bouwstenen voor flows met parameters.
+* loop
+* if - else statement
+* wait
+
+##### Lijst van voorbeeld cases in volgorde van informativiteit
+sumo wrestle (2): Dit is een programma waarbij twee Q-edisons tegen elkaar gaan "worstelen" binnen een cirkel. De cirkel wordt gemarkeerd door een dikke lijn, waardoor de Q-edions met hun linetracking sensor binnen het speelveld blijven. Zodra ze elkaar tegen komen proberen ze elkaar uit de ring te duwen. 
+
+Deze case geeft het anticipatie en reactie vermogen van de Q-edisons weer. Dit zou goed kunnen worden gebruikt om bepaalde situaties te illustreren waarbij fysieke strijd tussen twee of meerdere partijen nodig is. 
+
+line tracker (1): Dit programma zorgt ervoor dat je Q-edison een getrokken (solid) lijn volgt door middel van zijn linetracking sensor. Dit zou goed kunnen worden gebruikt om bijvoorbeeld een race te simuleren. 
+
+clap controlled driving (1): Bij dit programma maakt de de Q-edison gebruik van zijn geluidsensor om een bepaalde actie uit te voeren. In principe is representeert dit het zintuig horen, waarop een reactie volgt. Een mogelijke test zou kunnen zijn om uit te zoeken hoe hard het aantal decibel moet zijn voordat de Q-edison daadwerkelijk reageert. 
+
+follow torch (1): De Q-edison is met dit programma in staat om licht te volgen door middel van zijn lichtsensor. Hiermee wordt het zintuig zien gesimuleerd. Door middel van een experiment zou je kunnen uitzoeken hoeveel licht er voor nodig is om de lichtsensor te activeren. 
+
+avoid obstacles (1): De Q-edison anticipeert door middel van zijn infrarood sensor op obstakels en voert vervolgens een actie uit. In dit programma is ingesteld dat de Q-edison het obstakel gaat vermijden door eerst het obstakel te herkennen en vervolgens om te draaien en verder te rijden.
+
+##### Reflectie
+Vandaag hebben wij als team kennis gemaakt met de mogelijkheden van de Q-edison. Door middel van de sensoren en toegankelijkheid van het programmeren kunnen we met de Q-edison verschillende situaties simuleren om onze hypotheses te toetsen. 
+
+Zoals eerder genoemd bevat de Q-edison twee zintuigen: zien en horen. Door middel van deze twee zintuigen kunnen we de Q-edisons tot op een zekere hoogte representatief stellen voor gedragingen/acties van mensen. Ook hier zien wij mogelijkheden om een prototype te maken met behulp van een Q-edison. Helaas is het niet mogelijk (of heel lastig) om aan de Q-edison andere sensoren toe te voegen. Door bijvoorbeeld een druksensor aan het apparaat toe te voegen zouden we ook het zintuig voelen kunnen gebruiken. 
+
 
 ##### Test
 
