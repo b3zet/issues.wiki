@@ -97,26 +97,26 @@ Vrijgezellen Millenials die frequent op een date gaan.
 
 ##### 20 vragen aan de doelgroep
 
-*Met wat voor doel date je?								M
-*Hoe leer je iemand het liefst kennen voor je überhaupt gaat daten?		M
-*Wat moet voor jou de doorslag geven om met iemand te daten?			M
-*Ben je de eerste date wat afstandelijk of zoek je de intimiteit op?			M
-*Wat doet voor jou afbreuk aan een ideale date?					M
-*Waar date je het liefst?								M
-*Heb je ooit iemand een tweede kans gegeven na een slechte deed?		M
-*Doe je je vaak anders voor dan je bent tijdens een date, zo ja waarom?		M
-*Wat moet er voor jou zijn om een goede klik te hebben?				M
-*Vraag jij meestal iemand op date of wacht je tot je gevraagd wordt?		S
-*Zou je het er voor over hebben lang te moeten reizen voor een date?		S
-*Ben je vaak gespannen tijdens date?						S
-*Zijn er een aantal dates nodig voordat je het doet? 					S
-*Wat wil je het liefst van die persoon te weten komen tijdens een date?		S
-*Date je in de hoop er een serieuze relatie aan over te houden of juist niet,		C
-*Hoe lang duurt een ideale date voor jou?						C
-*Wat is voor jou belangrijker uiterlijk of innerlijk?					C
-*Waar let je op bij iemand zijn uiterlijk?						W
-*Waar let je op bij iemand zijn innerlijk?						W
-*Zou je met iemand daten die een kind heeft, waarom?				W
+* Met wat voor doel date je?								M
+* Hoe leer je iemand het liefst kennen voor je überhaupt gaat daten?		M
+* Wat moet voor jou de doorslag geven om met iemand te daten?			M
+* Ben je de eerste date wat afstandelijk of zoek je de intimiteit op?			M
+* Wat doet voor jou afbreuk aan een ideale date?					M
+* Waar date je het liefst?								M
+* Heb je ooit iemand een tweede kans gegeven na een slechte deed?		M
+* Doe je je vaak anders voor dan je bent tijdens een date, zo ja waarom?		M
+* Wat moet er voor jou zijn om een goede klik te hebben?				M
+* Vraag jij meestal iemand op date of wacht je tot je gevraagd wordt?		S
+* Zou je het er voor over hebben lang te moeten reizen voor een date?		S
+* Ben je vaak gespannen tijdens date?						S
+* Zijn er een aantal dates nodig voordat je het doet? 					S
+* Wat wil je het liefst van die persoon te weten komen tijdens een date?		S
+* Date je in de hoop er een serieuze relatie aan over te houden of juist niet,		C
+* Hoe lang duurt een ideale date voor jou?						C
+* Wat is voor jou belangrijker uiterlijk of innerlijk?					C
+* Waar let je op bij iemand zijn uiterlijk?						W
+* Waar let je op bij iemand zijn innerlijk?						W
+* Zou je met iemand daten die een kind heeft, waarom?				W
 
 ##### Flows voor de testcase
 
