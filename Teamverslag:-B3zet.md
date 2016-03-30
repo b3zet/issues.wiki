@@ -321,11 +321,12 @@ De huidige situatie is dat het lastig is om je date zover te krijgen om mee naar
 
 ### Week 5
 
+> ### VOOR WEEK 5 ZIJN ER VEEL INDIVIDUELE OPDRACHTEN, VANDAAR DE ALGEMENE REFLECTIE
+In week 4 hebben wij een arduino prototype gemaakt. Zodra de arduino aan is, gaat er een timer lopen. Deze timer houd het aantal seconden en minuten bij. De timer stopt als de druksensor ingedrukt is. Het prototype werkt goed, maar de sensoren zijn niet 100% werkend en ons concept is een stuk uitgebreider (zie concept). Om ons prototype uit te breiden willen we de druksensor gebruiker als input, de timer als effect op de input en een fysieke feedback in bouwen. Voor de gebruiker (student) om te weten waar de timer over gaat, moet hij een legenda of indicatie hebben. Voor ons prototype willen we dit doen, door een rgb led te gebruiken. De rgb-led zal verschillende kleuren krijgen waardoor de gebruiker weet met welke categorie hij te maken heeft.
 
-##### Prototype
-
-##### Test
-
-##### Analyse
-
-##### Ontwerpen
+De categorieeën die wij bedacht hebben voor het prototype zijn:
+* School
+* Vrije tijd
+* Sport
+* Werk
+* Verjaardagen
