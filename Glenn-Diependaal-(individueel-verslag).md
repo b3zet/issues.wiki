@@ -128,7 +128,8 @@ We hebben besloten om nog geen conclusie te trekken voor de testcase, omdat we e
 
 #### Prototype
 
-#### Testen
+##### Wat zijn de overeenkomsten en verschillen tussen de Q Edison en de Arduino?
+Ze hebben allebei inputs om iets in te kunnen laden.
 
 #### Analyse
 
