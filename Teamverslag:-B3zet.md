@@ -23,15 +23,15 @@ horen en zien.
 * Rijden (wielen draaien)
 * Anticiperen en reageren
 
-##### Hoe kan ik programmeren?
+###### Hoe kan ik programmeren?
 Er zijn een aantal voorgeprogrammeerde codes beschikbaar in de vorm van een barcode. De Q-edison is in staat om deze barcodes in te lezen waardoor het programma wordt ingeladen. Ook is er software aanwezig waarmee je je eigen code kunt schrijven. Door de Q-edison met een kabel te koppelen aan de computer wordt het programma ingeladen.
 
-##### Lijst van bouwstenen voor flows met parameters.
+###### Lijst van bouwstenen voor flows met parameters.
 * loop
 * if - else statement
 * wait
 
-##### Lijst van voorbeeld cases in volgorde van informativiteit
+###### Lijst van voorbeeld cases in volgorde van informativiteit
 sumo wrestle (2): Dit is een programma waarbij twee Q-edisons tegen elkaar gaan "worstelen" binnen een cirkel. De cirkel wordt gemarkeerd door een dikke lijn, waardoor de Q-edions met hun linetracking sensor binnen het speelveld blijven. Zodra ze elkaar tegen komen proberen ze elkaar uit de ring te duwen. 
 
 Deze case geeft het anticipatie en reactie vermogen van de Q-edisons weer. Dit zou goed kunnen worden gebruikt om bepaalde situaties te illustreren waarbij fysieke strijd tussen twee of meerdere partijen nodig is. 
@@ -44,13 +44,37 @@ follow torch (1): De Q-edison is met dit programma in staat om licht te volgen d
 
 avoid obstacles (1): De Q-edison anticipeert door middel van zijn infrarood sensor op obstakels en voert vervolgens een actie uit. In dit programma is ingesteld dat de Q-edison het obstakel gaat vermijden door eerst het obstakel te herkennen en vervolgens om te draaien en verder te rijden.
 
+
+
+###### Wat zijn de beperkingen van een Q-edison?
+
+* Emoties aanvoelen, daar is geen sensor voor.
+* Gezichtswaarnemingen kan hij niet vastleggen.
+* Flexibel gedrag, hij doet wat er verteld wordt maar komt niet met eigen input.
+* Risico nemen, hij heeft geen inschattingsvermogen.
+* Socialiseren, toont geen initiatief.
+* Vliegen, het is geen drone
+* Hij kan niet lopen want de Q Edison heeft alleen wielen
+* Hij kan niet springen omdat hij geen hydraulics heeft
+* Hij kan niet rollen of zich omdraaien (dit zou mogelijk zijn met hydraulics)
+* Hij kan niet over ijs rijden (wielen zijn te glad)
+* 3d objecten + keuzes maken
+* hij kan niet zwemmen
+* hij kan niet van grote hoogtes vallen
+* hij kan geen schade detecteren, hij heeft geen sensor
+* Bewustzijn
+* Persoonlijkheid
+* Perceptie
+* Leven
+* Met elkaar communiceren. Er is geen vorm hoe we met elkaar kunnen communiceren.
+
 ##### Reflectie
 Vandaag hebben wij als team kennis gemaakt met de mogelijkheden van de Q-edison. Door middel van de sensoren en toegankelijkheid van het programmeren kunnen we met de Q-edison verschillende situaties simuleren om onze hypotheses te toetsen. 
 
-Zoals eerder genoemd bevat de Q-edison twee zintuigen: zien en horen. Door middel van deze twee zintuigen kunnen we de Q-edisons tot op een zekere hoogte representatief stellen voor gedragingen/acties van mensen. Ook hier zien wij mogelijkheden om een prototype te maken met behulp van een Q-edison. Helaas is het niet mogelijk (of heel lastig) om aan de Q-edison andere sensoren toe te voegen. Door bijvoorbeeld een druksensor aan het apparaat toe te voegen zouden we ook het zintuig voelen kunnen gebruiken. 
-
+Zoals eerder genoemd bevat de Q-edison twee zintuigen: zien en horen. Door middel van deze twee zintuigen kunnen we de Q-edisons tot op een zekere hoogte representatief stellen voor gedragingen/acties van mensen. Ook hier zien wij mogelijkheden om een prototype te maken met behulp van een Q-edison. Helaas is het niet mogelijk (of heel lastig) om aan de Q-edison andere sensoren toe te voegen. Door bijvoorbeeld een druksensor aan het apparaat toe te voegen zouden we ook het zintuig voelen kunnen illusteren. 
 
 ##### Test
+
 
 ##### Analyse
 
