@@ -216,7 +216,8 @@ Afgewezen				-	Aangenomen
 ###### Gekozen probleemstelling
 **Date in de bar - Erotieke thuissessie**
 
-##### Keuze voor dit probleem
+###### Keuze voor dit probleem
+
 
 	
 
