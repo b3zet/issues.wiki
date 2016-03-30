@@ -98,6 +98,7 @@ Een aanname in de vorm van een vraagstelling.
 ###### Theory
 In de wetenschap is theorie een model die je kunt toetsen aan de werkelijkheid. Over het geheel is een theorie een denkbeeld, ondersteund met argumenten/verklaringen, over bepaalde aspecten. Het staat in onderlinge samenhang met de hypothese. 
 
+##### Reflectie
 Vandaag hebben we de basis van een gecontroleerd experiment geleerd. Doordat we nu kennis hebben gemaakt met de structuur van een gecontroleerd experiment kunnen we het gaan toepassen. Tijdens de testfase hebben we een experiment ontworpen met de Q-edison. We hebben uitgezocht hoe het komt dat de ene Q-edison sneller is dan de andere. Allereerst hebben we de Q-edisons gemarkeerd met een letter (A/B). Beide Q-edisons werden gestart vanaf de startlijn (CV). Het startsein: een tik met een pen tussen de twee Q-edisons, zorgde ervoor dat ze tegelijk startte. Hier begonnen we ons meteen al af te vragen of beide sensoren wel even goed zouden werken (IV). De dependent variabele bij dit experiment zijn tijd en de afstand. 
 
 De hypothese die wij bij dit experiment hebben vastgesteld was:
@@ -131,6 +132,12 @@ Test 2: http://youtu.be/ILrO5xNCk_Q
 ###### Welke aspecten ga je als team inzetten in de volgende ontwerpcyclus. Waarom wel of niet?
 Human centered design gaat uit vanuit het conceptuele model, waardoor er na uitvoering testen worden gedaan om het concept beter te laten aansluiten bij het gedrag van de gebruikers.
 Wat wij in deze les mee hebben gekregen is dat als je begint met het ethologische model te analyseren (bijvoorbeeld met een onderzoekstechniek “Fly on the wall”), je veel problemen kunt voorkomen voordat het concept nog is gerealiseerd.
+
+###### Laat zien met een video dat de menselijke maat van toepassing is op drones
+https://www.youtube.com/watch?v=ff8ELzKHxh0
+
+De video toont een autonome drone. Dit houdt in dat de drone op basis van zijn waarnemingen kan bepalen waar hij heen moet en wat hij moet ontwijken. De drone bepaald zijn positie door de omgeving te scannen. Door middel van van lasers en GPS wordt er een 3D map gecreeërd. Op basis van zijn 3D omgeving gaat hij een bepaalde handeling uitvoeren. Het anticiperen (d.m.v. sensoren) op een situatie met een daarop volgende actie uit te voeren komt overeen met het menselijk gedrag. Het verschil tussen een mens en deze autonome drone is dat een mens zijn eigen interpretatie geeft aan zijn waarnemingen waardoor de beslissing gebonden kan zijn aan bijv. context/empathisch vermogen. Een drone is geprogrammeerd om een vaste handeling uit te voeren zoals de mens dat bedoeld heeft. Het inschattingsvermogen van een drone wordt gebaseerd op algoritmes en niet op persoonlijke ingeving, zoals bij mensen.
+
 
 
 ##### Ontwerpen
