@@ -138,11 +138,90 @@ https://www.youtube.com/watch?v=ff8ELzKHxh0
 
 De video toont een autonome drone. Dit houdt in dat de drone op basis van zijn waarnemingen kan bepalen waar hij heen moet en wat hij moet ontwijken. De drone bepaald zijn positie door de omgeving te scannen. Door middel van van lasers en GPS wordt er een 3D map gecreeërd. Op basis van zijn 3D omgeving gaat hij een bepaalde handeling uitvoeren. Het anticiperen (d.m.v. sensoren) op een situatie met een daarop volgende actie uit te voeren komt overeen met het menselijk gedrag. Het verschil tussen een mens en deze autonome drone is dat een mens zijn eigen interpretatie geeft aan zijn waarnemingen waardoor de beslissing gebonden kan zijn aan bijv. context/empathisch vermogen. Een drone is geprogrammeerd om een vaste handeling uit te voeren zoals de mens dat bedoeld heeft. Het inschattingsvermogen van een drone wordt gebaseerd op algoritmes en niet op persoonlijke ingeving, zoals bij mensen.
 
+_Drones and the Question of “The Human” - Roger Berkowitz_
 
 
 ##### Ontwerpen
 
+###### Plan deze ontwerpfase (één of twee keer 90 minuten); timebox de taken.
+* 20 Min - divergeren (issues) 
+* 10 Min - convergeren (1 issue kiezen
+* 30 Min - divergeren (vragen)
+* 30 Min - vragen sorteren MOSCOW
+* Totaal = 90 Min
 
+###### Elk teamlid stelt ten minste 20 mogelijke en onmogelijke problematische overgangen in het leven van een student voor.
+
+Simpele (ongezonde) maaltijd klaarmaken - gezonde maaltijd koken
+Bank zitten - fitnessen
+Bank zitten - schoonmaken
+Bezig op internet - huiswerk maken.
+Thuis dingen doen - naar je ouders gaan
+Niet opruimen - opruimen
+Vuile vaat - schone vaat
+Geen boodschappen - Boodschappen gedaan
+Onbewust eten - bewust eten
+Geld uitgeven - geld sparen
+Vermoeid voelen - Fit voelen
+Stress	- Relaxed
+Als een hermietkreeft leven - Sociaal leven
+Roker	- Geen roker
+Belastingschuld - Geen belastingschuld
+Ranja drinken - Bier drinken
+geen muziek - Muziek luisteren
+Somber leven - Blij leven
+Super Saiyen 1 - Super Saiyen 2
+Date in de bar - Erotieke thuissessie	
+Wakker worden	- 	Naar school gaan
+Onbegrijpelijke les	-	Begrijpen
+Thuis zijn   		-	Iets leuks met vrienden zijn
+Moe			-	Uitgerust
+Gitaar vals		-	Gestemt
+Lege koelkast		-	Volle koelkast
+Honger		-	Voldaan
+Geen conditie		-	Marathon lopen
+Geen geld		-	Miljonair
+Bleke huid		-	Bruine huid
+Batterij leeg		-	Batterij vol
+Wekker niet gezet	-	Op tijd wakker worden
+Gestrest		-	Zen
+Dik			-	Dun
+Kwaad			-	Kalm
+Inspiratieloos		-	Vol Inspiratie
+Opdrachten hebben	-	Opdrachten voltooid
+Koude douche		-	Perfecte temperatuur douche
+Behoefte aan lol	-	Geëntertained
+Gevaar		-	Veilig
+Negeren				- 	Reageren
+Invalide				- 	Lopen
+Sinaasappelsap uit een pak		- 	Verse sinaasappelsap 
+Neerstorten				-	Vliegen
+Aan de medicijnen			-	Gezond
+Nemen					-	Geven
+Dronken				-	Nuchter
+Mis slaan				-	Raak slaan
+Opgeven				-	Doorzetten
+Volle band				-	Lekke band
+Gespannen				-	Ontspannen
+Gele tanden				-	Witte tanden
+Dakloos				-	In een huis wonen
+Lege zalen				-	Volle zalen
+Zinken					-	Drijven
+Doof					-	Horen
+Blind					-	Zien
+Donker					-	Licht
+Glas half leeg				-	Glas half vol
+Afgewezen				-	Aangenomen
+
+###### Gekozen probleemstelling
+**Date in de bar - Erotieke thuissessie**
+
+##### Keuze voor dit probleem
+
+	
+
+
+			
 
 
 ### Week 2
