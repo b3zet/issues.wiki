@@ -132,39 +132,39 @@ We hebben besloten om nog geen conclusie te trekken voor de testcase, omdat we e
 Ik zou de arduino gebruiken voor het vergemakkelijken van kleine handelingen thuis. Het aanzetten van mijn pc, het openen en opslot doen van de voordeur, koffie zetten, verwarming aanzetten.
 
 1. PIR Motion Sensor (JST)
-* $9.95
-* beweging
-* Één ster
-* Zeer nauwkeurig bij lichte bewegingen, heeft verder met de afstand van de adruino te maken.
-* Beweging voor de koelkast waardoor je een reminder krijgt.
+$9.95
+beweging
+Één ster
+Zeer nauwkeurig bij lichte bewegingen, heeft verder met de afstand van de adruino te maken.
+Beweging voor de koelkast waardoor je een reminder krijgt.
 
 2. Temperature Sensor - TMP36
-* .50
-* Temperatuur
-* Twee sterren
-* Nauwkeurig en eenvoudig in gebruik en hoeft niet gekalibreerd te worden.
-* Meet de temperatuur buiten waarbij de adruino advies kan geven over wat je voor drinken mee moet nemen.
+$1.50
+Temperatuur
+Twee sterren
+Nauwkeurig en eenvoudig in gebruik en hoeft niet gekalibreerd te worden.
+Meet de temperatuur buiten waarbij de adruino advies kan geven over wat je voor drinken mee moet nemen.
 
 3. Geophone - SM-24
-* 9.95
-* Meet grondtrillingen/aardbevegingen
-* Twee sterren
-* Nauwkeurig en hoeft niet gekalibreerd te worden.
-* Energie kan gebruikt worden om de adruino te laten werken.
+$59.95
+Meet grondtrillingen/aardbevegingen
+Twee sterren
+Nauwkeurig en hoeft niet gekalibreerd te worden.
+Energie kan gebruikt worden om de adruino te laten werken.
  
 4. SparkFun RGB Light Sensor - ISL29125
-* .95
-* Reageert op licht
-* Één ster
-* Nauwkeurig en hoeft niet gekalibreerd te worden.
-* Kan reageren op wanneer het licht aan gaat in de kamer.
+$7.95
+Reageert op licht
+Één ster
+Nauwkeurig en hoeft niet gekalibreerd te worden.
+Kan reageren op wanneer het licht aan gaat in de kamer.
 
 5.Magnetic Door Switch Set
-* .95
-* Reageert op wanneer een deur open of dicht is.
-* Twee sterren
-* Bauwkeurig en hoeft niet gekalibreerd te worden.
-* Kan weergeven wanneer iemand zijn eten uit de koelkast heeft meegenomen (wanneer de koelkast voor het laatst open is geweest)
+$2.95
+Reageert op wanneer een deur open of dicht is.
+Twee sterren
+Bauwkeurig en hoeft niet gekalibreerd te worden.
+Kan weergeven wanneer iemand zijn eten uit de koelkast heeft meegenomen (wanneer de koelkast voor het laatst open is geweest)
 
 #### Analyse
 
