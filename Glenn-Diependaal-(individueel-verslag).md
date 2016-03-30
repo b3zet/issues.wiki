@@ -132,11 +132,11 @@ We hebben besloten om nog geen conclusie te trekken voor de testcase, omdat we e
 Ik zou de arduino gebruiken voor het vergemakkelijken van kleine handelingen thuis. Het aanzetten van mijn pc, het openen en opslot doen van de voordeur, koffie zetten, verwarming aanzetten.
 
 1. PIR Motion Sensor (JST)
-+ $9.95
-+ beweging
-+ Één ster
-+ Zeer nauwkeurig bij lichte bewegingen, heeft verder met de afstand van de adruino te maken.
-+ Beweging voor de koelkast waardoor je een reminder krijgt.
+- $9.95
+- beweging
+- Één ster
+- Zeer nauwkeurig bij lichte bewegingen, heeft verder met de afstand van de adruino te maken.
+- Beweging voor de koelkast waardoor je een reminder krijgt.
 
 2. Temperature Sensor - TMP36
 + $1.50
