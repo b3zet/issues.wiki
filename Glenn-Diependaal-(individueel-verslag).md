@@ -37,14 +37,8 @@ Een Controlled Experiment moet altijd een fair test zijn.
 
 
 ##### Reflectie
-Vandaag hebben we de basis van een gecontroleerd experiment geleerd. Doordat we nu kennis hebben gemaakt met de structuur van een gecontroleerd experiment kunnen we het gaan toepassen. Tijdens de testfase hebben we een experiment ontworpen met de Q-edison. We hebben uitgezocht hoe het komt dat de ene Q-edison sneller is dan de andere. Allereerst hebben we de Q-edisons gemarkeerd met een letter (A/B). Beide Q-edisons werden gestart vanaf de startlijn. Het startsein: een tik met een pen tussen de twee Q-edisons, zorgde ervoor dat ze tegelijk startte. Hier begonnen we ons meteen al af te vragen of beide sensoren wel even goed zouden werken (IV). De dependent variabele bij dit experiment zijn tijd en de afstand. 
-
-De hypothese die wij bij dit experiment hebben vastgesteld was:
-_De snelheid van een Q-edison is afhankelijk van de hoeveelheid energie in de batterijen. _
-
-Om andere factoren uit te sluiten hebben we getest of de wielen van invloed waren op de snelheid van de Q-edisons. Dit bleek achteraf niet zo te zijn. Nadat we de batterijen hadden verwisseld werd onze hypothese bevestigd. Om het zeker te weten hebben we de batterijen twee keer verwisseld. 
-
-Het opstellen van de backbone van ons eigen experiment heb ik nog niet gedaan. Ik vind dat ik met de bovenstaande test al heb bewezen dat ik begrijp wat een gecontroleerd experiment inhoud. Bij het opstellen van de backbone moest je al een onderwerp kiezen. Voor mij was dit nog niet het juiste moment om een onderwerp te kiezen doordat ik me er niet voldoende in heb kunnen verdiepen. Indien we de ontwerpfase eerder hadden gehad had ik de backbone kunnen opzetten.
+Tijdens onze eerste testfase hebben we de basis meegekregen hoe je een gecontroleerd experiment moet uitvoeren. Via deze video kregen we te zien hoe je het kunt toepassen binnen je eigen experiment en waar het aan moet voldoen om een goed experiment uit te kunnen voeren. Na de video te hebben bekeken zijn we begonnen aan een experiment met de Q-edisons. We hebben bekeken wat de reden is dat de een sneller is dan de ander. We hebben beide Q-edisons een naam gegeven en beide tegen een plank gezet als start van de race. Het startsein deden weer door middel van een tik met een pen tussen beide Q-edisons en dit zorgde voor een gelijke start. Om de geluidssensor te testen om te kijken of ze beide wel even goed functioneerde hebben we op verschillende afstanden het startsein getest. Dependent variabele bij dit experiment zijn tijd en de afstand. De hypothese was of de snelheid van een Q-edison afhankelijk is van de hoeveelheid energie in de batterij.
+Om verder te onderzoeken om te kijken of er andere factoren een rol speelde hebben we testen uitgevoerd door wielen om te wisselen. Dit had verder geen invloed, maar door de batterijen uiteindelijk te verwisselen werd de hypothese van ons bevestigd. Voor de zekerheid hebben we het meerdere keren getest en op verschillende afstanden.
 
 #### Analyse
 
