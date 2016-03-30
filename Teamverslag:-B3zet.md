@@ -288,6 +288,41 @@ De huidige situatie is dat het lastig is om je date zover te krijgen om mee naar
 * Waar let je op bij iemand zijn innerlijk?						W
 * Zou je met iemand daten die een kind heeft, waarom?				W
 
+###### Must have
+* Hoe begin je met voorstellen?							
+* Heb je bepaalde gespreksonderwerpen die je probeert te vermijden?		
+* Hoe merk je dat je goed of slecht bezig bent? 					
+* Hoe zorg je ervoor dat je iemand mee naar huis kan nemen?			
+* Hoe selecteer je de juiste locatie voor een date? Speelt dit een rol in de erotieke thuissessie? 										
+* Ben je wel eens met iemand meegegaan naar huis na een date? Hoe kwam dat?	
+* Probeer je je date fysiek aan te raken? zo ja, hoe? 					
+* Wat zou je anders doen op de volgende date? 					
+* Wat is jouw grootste afknapper? 							
+* Hoe vaak ga je op een date?								
+* Hoe komt een date tot stand? 							
+* Is het mogelijk om zonder date een erotieke thuis sessie te garanderen?
+* Met wat voor doel date je?								M
+* Hoe leer je iemand het liefst kennen voor je überhaupt gaat daten?		M
+* Wat moet voor jou de doorslag geven om met iemand te daten?			M
+* Ben je de eerste date wat afstandelijk of zoek je de intimiteit op?			M
+* Wat doet voor jou afbreuk aan een ideale date?					M
+* Waar date je het liefst?								M
+* Heb je ooit iemand een tweede kans gegeven na een slechte deed?		M
+* Doe je je vaak anders voor dan je bent tijdens een date, zo ja waarom?		M
+* Wat moet er voor jou zijn om een goede klik te hebben?				M
+
+###### Flows
+![flows](http://i.imgur.com/EUa0smW.jpg)
+
+##### Reflectie
+We hebben besloten om nog geen conclusie te trekken voor de testcase, omdat we eerst de cases willen voorleggen aan de rest van ons team voordat we er mee verder gaan. Door de MOSCOW methode hebben we bepaald welke vragen het meest relevant en waardevol zijn voor ons om te beantwoorden. Aan de hand van deze vragen hebben we de flows bedacht zoals de afbeelding hierboven aangeeft. Het meest zijn we geïnteresseerd in het gedrag van doelgroep tijdens een date. Onze aanname/hypothese is namelijk dat het gedrag van bepalend is op de besluitvorming van het meisje tijdens de date. Daarnaast willen we onderzoeken in hoeverre het nuttigen van alcohol afhankelijk is met de besluitvorming. Daarom gaat onze voorkeur uit naar flow nummer #1 en #5.
+
+Daarentegen hebben we wel een lastig onderwerp gekozen om een gecontroleerd experiment uit te voeren. Doordat we de test met verschillende mensen moeten doen komen er ook steeds meer variabelen bij, waardoor het lastig wordt om het constant te houden. We zouden dit kunnen oplossen door het onderzoek in grote getallen te doen en daar het gemiddelde van te nemen of mensen zoeken die vergelijkbare interesses/gedachtes/gedragingen hebben om er een 'fair' experiment van te maken.
+
+###### Convergeren
+Onze aanpak was om van ieder teamlid 4 items te selecteren (door te markeren) die ons interessant leek om te onderzoeken. Vervolgens hebben we de 12 geselecteerde items besproken, waarna ieder een keuze moest maken uit de lijst van een ander. Hierdoor hadden we nog 3 items over, waarna vervolgens onze keuze is gevallen op: 
+** Date in de bar --> Erotieke thuissessie (meisje mee naar huis). **
+
 
 
 ### Week 2
