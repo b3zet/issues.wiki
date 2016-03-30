@@ -102,7 +102,8 @@ _De snelheid van een Q-edison is afhankelijk van de hoeveelheid energie in de ba
 
 Om andere factoren uit te sluiten hebben we getest of de wielen van invloed waren op de snelheid van de Q-edisons. Dit bleek achteraf niet zo te zijn. Nadat we de batterijen hadden verwisseld werd onze hypothese bevestigd. Om het zeker te weten hebben we de batterijen twee keer verwisseld. 
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/90uw8GkzN4E" frameborder="0" allowfullscreen></iframe>
+[!image alt text](https://youtu.be/90uw8GkzN4E.jpg)
+[link text](https://youtu.be/90uw8GkzN4E "Test #1")
 
 
 Het opstellen van de backbone van ons eigen experiment heb ik nog niet gedaan. Ik vind dat ik met de bovenstaande test al heb bewezen dat ik begrijp wat een gecontroleerd experiment inhoudt. Bij het opstellen van de backbone moest je al een onderwerp kiezen. Voor mij was dit nog niet het juiste moment om een onderwerp te kiezen doordat ik me er niet voldoende in heb kunnen verdiepen. Indien we de ontwerp fase eerder hadden gehad had ik de backbone vrij gemakkelijk kunnen opzetten.
