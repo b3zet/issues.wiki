@@ -128,8 +128,8 @@ We hebben besloten om nog geen conclusie te trekken voor de testcase, omdat we e
 
 #### Prototype
 
-##### Wat zijn de overeenkomsten en verschillen tussen de Q Edison en de Arduino?
-Ze hebben allebei inputs om iets in te kunnen laden.
+##### Arduino vs. Q Edison
+Ik zou de arduino gebruiken voor het vergemakkelijken van kleine handelingen thuis. Het aanzetten van mijn pc, het openen en opslot doen van de voordeur, koffie zetten, verwarming aanzetten.
 
 #### Analyse
 
