@@ -38,6 +38,7 @@ Een Controlled Experiment moet altijd een fair test zijn.
 
 ##### Reflectie
 Tijdens onze eerste testfase hebben we de basis meegekregen hoe je een gecontroleerd experiment moet uitvoeren. Via deze video kregen we te zien hoe je het kunt toepassen binnen je eigen experiment en waar het aan moet voldoen om een goed experiment uit te kunnen voeren. Na de video te hebben bekeken zijn we begonnen aan een experiment met de Q-edisons. We hebben bekeken wat de reden is dat de een sneller is dan de ander. We hebben beide Q-edisons een naam gegeven en beide tegen een plank gezet als start van de race. Het startsein deden weer door middel van een tik met een pen tussen beide Q-edisons en dit zorgde voor een gelijke start. Om de geluidssensor te testen om te kijken of ze beide wel even goed functioneerde hebben we op verschillende afstanden het startsein getest. Dependent variabele bij dit experiment zijn tijd en de afstand. De hypothese was of de snelheid van een Q-edison afhankelijk is van de hoeveelheid energie in de batterij.
+
 Om verder te onderzoeken om te kijken of er andere factoren een rol speelde hebben we testen uitgevoerd door wielen om te wisselen. Dit had verder geen invloed, maar door de batterijen uiteindelijk te verwisselen werd de hypothese van ons bevestigd. Voor de zekerheid hebben we het meerdere keren getest en op verschillende afstanden.
 
 #### Analyse
