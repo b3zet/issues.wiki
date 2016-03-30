@@ -217,12 +217,77 @@ Afgewezen				-	Aangenomen
 **Date in de bar - Erotieke thuissessie**
 
 ###### Keuze voor dit probleem
+1. Wij zijn niet bang voor een uitdaging.
+2. We konden ons al visualiseren hoe het prototype er ongeveer uit zou gaan zien.
 
+###### Doelgroep
+Vrijgezellen Millenials die frequent op een date gaan.
 
-	
+###### huidige situatie en gewenste situatie
+De huidige situatie is dat het lastig is om je date zover te krijgen om mee naar huis te gaan. Wij willen onderzoeken hoe dit komt en hoe we dit kunnen oplossen. Indien we de oplossing hebben gevonden komen we in een situatie waarin we een succesformule hebben om je date zover te krijgen dat ze met je meegaat(gewenste situatie).
+ 
+###### Vragen voor de doelgroep
+Hoe begin je met voorstellen?							M
+Heb je bepaalde gespreksonderwerpen die je probeert te vermijden?		M
+Hoe merk je dat je goed of slecht bezig bent? 					M
+Hoe zorg je ervoor dat je iemand mee naar huis kan nemen?			M
+Hoe selecteer je de juiste locatie voor een date? Speelt dit een rol in de erotieke thuissessie? 										M
+Ben je wel eens met iemand meegegaan naar huis na een date? Hoe kwam dat?	M
+Probeer je je date fysiek aan te raken? zo ja, hoe? 					M
+Wat zou je anders doen op de volgende date? 					M
+Wat is jouw grootste afknapper? 							M
+Hoe vaak ga je op een date?								M
+Hoe komt een date tot stand? 							M
+Is het mogelijk om zonder date een erotieke thuis sessie te garanderen?		M
+Waar loop je tegenaan bij een date?							S
+Probeer je altijd iemand mee naar huis te nemen voor een erotieke thuissessie?	S
+Hoe bereid je je voor?									S
+Geef je complimentjes tijdens een date? Zo ja, kan je voorbeelden noemen?	S
+Hoelang duurt een gemiddelde goede date?						S
+Heb je een bepaald ritueel voordat je naar de date gaat?				C
+Ben je wel eens weggelopen tijdens een date? zo ja, waarom?			C
+Kun je een succesvolle date beschrijven? / Wat maakt een date succesvol? 	C
+Wat zou er moeten gebeuren om jouw date thuis uit te nodigen?			M
+Maakt de locatie veel impact op “de” beslissing?					M
+Hoe gedraag je je tijdens een date?							M
+In hoeverre speelt alcohol hier een rol in?						M
+Wat zijn je behoeftes tijdens een date?						M
+Wat zijn jouw do’s en dont’s tijdens een date?					M
+Wat is voor jou echt TOO Much?							M
+Hoe kan iemand jou imponeren?							M
+Heb je wel eens een one-night-stand gehad?					S
+Wat doe je tijdens een date?								S
+Wat kan “de” gedachte voor je verpesten?						S
+Hoe vaak heb je dates?								S
+Hoe komt jouw date tot stand?							S
+Hoe selecteer je je date?								C
+Speelt deze keuze om “het te doen” een rol tijdens een date?			C
+Hoe fantaseer je over de date voordat deze plaatsvind?				C
+Ben je bereidt om iemand thuis uit te nodigen na een date? (open maken)		W
+Hou je van een drankje?								W
+Is een bar de juiste locatie?								W
+Uiterlijk of Innerlijk?									W
+Met wat voor doel date je?								M
+Hoe leer je iemand het liefst kennen voor je überhaupt gaat daten?		M
+Wat moet voor jou de doorslag geven om met iemand te daten?			M
+Ben je de eerste date wat afstandelijk of zoek je de intimiteit op?			M
+Wat doet voor jou afbreuk aan een ideale date?					M
+Waar date je het liefst?								M
+Heb je ooit iemand een tweede kans gegeven na een slechte deed?		M
+Doe je je vaak anders voor dan je bent tijdens een date, zo ja waarom?		M
+Wat moet er voor jou zijn om een goede klik te hebben?				M
+Vraag jij meestal iemand op date of wacht je tot je gevraagd wordt?		S
+Zou je het er voor over hebben lang te moeten reizen voor een date?		S
+Ben je vaak gespannen tijdens date?						S
+Zijn er een aantal dates nodig voordat je het doet? 					S
+Wat wil je het liefst van die persoon te weten komen tijdens een date?		S
+Date je in de hoop er een serieuze relatie aan over te houden of juist niet,		C
+Hoe lang duurt een ideale date voor jou?						C
+Wat is voor jou belangrijker uiterlijk of innerlijk?					C
+Waar let je op bij iemand zijn uiterlijk?						W
+Waar let je op bij iemand zijn innerlijk?						W
+Zou je met iemand daten die een kind heeft, waarom?				W
 
-
-			
 
 
 ### Week 2
