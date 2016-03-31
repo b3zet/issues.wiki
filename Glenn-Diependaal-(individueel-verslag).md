@@ -166,6 +166,8 @@ Ik zou de arduino gebruiken voor het vergemakkelijken van kleine handelingen thu
 * Bauwkeurig en hoeft niet gekalibreerd te worden.
 * Kan weergeven wanneer iemand zijn eten uit de koelkast heeft meegenomen (wanneer de koelkast voor het laatst open is * geweest)
 
+#### Testen
+
 #### Analyse
 
 #### Ontwerpen
