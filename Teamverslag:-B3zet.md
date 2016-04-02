@@ -457,89 +457,108 @@ kies per persoon vijf concrete sensoren om te verkennen. Beschrijf wat ze kunnen
 kies als team een set sensoren om te kopen
 
 ## Definition of done
+
 Kjell
+
 1.
 MPR121QR2 IC en fabrikant
-$14.95
-touch
-II
-fucked up - best redelijke nauwkeurig, behalve voor dikke vingers
-Pressure plates die weten wanneer je je bed uitstapt
+* $14.95
+* touch
+* II
+* fucked up - best redelijke nauwkeurig, behalve voor dikke vingers
+* Pressure plates die weten wanneer je je bed uitstapt
 2.
 SEN-12642 ROHS en fabrikant
-$10.95
-sound
-III
-nauwkeurigheid is lastig, heeft met frequentie en afstand te maken van de arduino en het geluid
+
+* $10.95
+* sound
+* III
+* nauwkeurigheid is lastig, heeft met frequentie en afstand te maken van de arduino en het geluid
 Geluid van de douche zorgt ervoor dat de arduino kan beginnen. Nadat het geluid van de douche is gestopt berekent de arduino de tijd die nog over is tot moment van vertrek. Hier zal hij op inspelen.
 
 3.
 DEV-12081 ROHS
 
-weather
-I
-De nauwkeurigheid van de weather shield module is goed, de verschillende elementen geven een redelijk exacte lijst aan data.
-De weather shield module kan in samenwerking met de temperatuur module tijd berekenen die de gebruiker nodig heeft
+* weather
+* I
+* De nauwkeurigheid van de weather shield module is goed, de verschillende elementen geven een redelijk exacte lijst aan * data. 
+* De weather shield module kan in samenwerking met de temperatuur module tijd berekenen die de gebruiker nodig heeft
+
 4.
 SEN-13007
-$31.95
-fingerprint - scan
-I
-De nauwkeurigheid van de fingerprint is hoog. Leest alleen persoonlijke afdrukken
+
+* $31.95
+* fingerprint - scan
+* I
+* De nauwkeurigheid van de fingerprint is hoog. Leest alleen persoonlijke afdrukken
+
 5.
 SEN-12804
-$54.95
-color camera
-II
-De nauwkeurigheid van de color comera is redelijk.
-Hij kan zien of je boterhammen aan het rotten zijn.
+
+* $54.95
+* color camera
+* II
+* De nauwkeurigheid van de color comera is redelijk.
+* Hij kan zien of je boterhammen aan het rotten zijn.
+
 Glenn
+
 1.
 PIR Motion Sensor (JST)
-$9.95
-beweging
-|
-Zeer nauwkeurig bij lichte bewegingen, heeft verder met de afstand van de adruino te maken.
-Beweging voor de koelkast waardoor je een reminder krijgt.
+
+* $9.95
+* beweging
+* |
+* Zeer nauwkeurig bij lichte bewegingen, heeft verder met de afstand van de adruino te maken.
+* Beweging voor de koelkast waardoor je een reminder krijgt.
+
 2.
 Temperature Sensor - TMP36
-$1.50
-Temperatuur
-||
-nauwkeurig en eenvoudig in gebruik en hoeft niet gekalibreerd te worden.
-Meet de temperatuur buiten waarbij de adruino advies kan geven over wat je voor drinken mee moet nemen.
+
+* $1.50
+* Temperatuur
+* ||
+* Nauwkeurig en eenvoudig in gebruik en hoeft niet gekalibreerd te worden.
+* Meet de temperatuur buiten waarbij de adruino advies kan geven over wat je voor drinken mee moet nemen.
+
 3.
 Geophone - SM-24
-$59.95
-Meet grondtrillingen/aardbevegingen
-||
-nauwkeurig en hoeft niet gekalibreerd te worden.
-Energie kan gebruikt worden om de adruino te laten werken..
+
+* $59.95
+* Meet grondtrillingen/aardbevegingen
+* ||
+* Nauwkeurig en hoeft niet gekalibreerd te worden.
+* Energie kan gebruikt worden om de adruino te laten werken..
 
 4.
 SparkFun RGB Light Sensor - ISL29125
-$7.95
-Reageert op licht
-|
-nauwkeurig en hoeft niet gekalibreerd te worden.
-Kan reageren op wanneer het licht aan gaat in de kamer.
+
+* $7.95
+* Reageert op licht
+* |
+* Nauwkeurig en hoeft niet gekalibreerd te worden.
+* Kan reageren op wanneer het licht aan gaat in de kamer.
+
 5.
 Magnetic Door Switch Set
-$2.95
-Reageert op wanneer een deur open of dicht is.
-||
-nauwkeurig en hoeft niet gekalibreerd te worden.
-Kan weergeven wanneer iemand zijn eten uit de koelkast heeft meegenomen (wanneer de koelkast voor het laatst open is geweest).
+
+* $2.95
+* Reageert op wanneer een deur open of dicht is.
+* ||
+* Nauwkeurig en hoeft niet gekalibreerd te worden.
+* Kan weergeven wanneer iemand zijn eten uit de koelkast heeft meegenomen (wanneer de koelkast voor het laatst open is geweest).
 
 Annop
 
-1. Force sensitive Resistor 0.5”
--variabele weerstand, registreert van 100g-10kg druk
-- $6.95
-- druksensor
-- rating
-- nauwkeurigheid
-- hoe werkt t samen met je concept?
+1. 
+Force sensitive Resistor 0.5”
+
+* variabele weerstand, registreert van 100g-10kg druk
+* $6.95
+* druksensor
+* rating
+* nauwkeurigheid
+* hoe werkt t samen met je concept?
 
 https://github.com/buimf/ubipsych/issues 
 ZX distance and gesture sensor XYZ interactive
