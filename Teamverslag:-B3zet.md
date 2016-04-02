@@ -425,12 +425,12 @@ Om dit te testen leek het ons een slim plan om even snel een paper prototype te 
 
 Om het teamverslag systematisch aan te pakken hebben we de weken onder de teamleden verdeeld. 
 
-Week 1: Jordi
-Week 2: Glenn
-Week 3: Annop
-Week 5: Kjell
-Week 6: Jordi
-Week 7: Kjell
+* Week 1: Jordi
+* Week 2: Glenn
+* Week 3: Annop
+* Week 5: Kjell
+* Week 6: Jordi
+* Week 7: Kjell
 
 De opdrachten zijn gezamenlijk besproken en probeerde het (indien nodig) aan te vullen. 
 Verder hebben we gekeken hoe we ons verder gingen voorbereiden op de eindexpositie. We hadden besloten om in het stadslab een behuizing te maken voor ons prototype. We hebben gekozen voor een acryl behuizing zodat de lampjes goed zichtbaar blijven. Daarnaast hebben we de LED lampjes opnieuw geprogrammeerd zodat het lijkt alsof er een ‘healthbar’ afloopt. We hopen hiermee de druk op de gebruiker meer uit te oefenen.
