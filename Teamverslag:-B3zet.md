@@ -416,3 +416,24 @@ Om dit te testen leek het ons een slim plan om even snel een paper prototype te 
 
 ![paper prototype #1](http://i.imgur.com/AREEjV3.jpg)
 ![paper prototype #2](http://i.imgur.com/4Ql0rLn.jpg)
+
+#### Week 6
+
+
+
+##### Plan van aanpak.
+
+Om het teamverslag systematisch aan te pakken hebben we de weken onder de teamleden verdeeld. 
+
+Week 1: Jordi
+Week 2: Glenn
+Week 3: Annop
+Week 5: Kjell
+Week 6: Jordi
+Week 7: Kjell
+
+De opdrachten zijn gezamenlijk besproken en probeerde het (indien nodig) aan te vullen. 
+Verder hebben we gekeken hoe we ons verder gingen voorbereiden op de eindexpositie. We hadden besloten om in het stadslab een behuizing te maken voor ons prototype. We hebben gekozen voor een acryl behuizing zodat de lampjes goed zichtbaar blijven. Daarnaast hebben we de LED lampjes opnieuw geprogrammeerd zodat het lijkt alsof er een ‘healthbar’ afloopt. We hopen hiermee de druk op de gebruiker meer uit te oefenen.
+
+#####Wat ging er goed en wat kan beter?
+Het verdelen van de taken was soepel verlopen. Er werden afspraken gemaakt om de opdrachten en bijbehorende reflecties af te ronden. Helaas konden we door omstandigheden geen unanieme deadline stellen, waardoor ieder zijn eigen deadline had aangegeven. Echter, werden ook deze deadlines niet door iedereen aangehouden. In het vervolg zou ik een samenwerkingsovereenkomst willen opstellen waarin staat aangegeven wat de gevolgen zijn indien de afspraken niet worden nagekomen. Hiermee creëer je de mogelijkheid om een deel van het probleem af te kaderen. Uiteindelijk heeft dit voor wat onenigheden veroorzaakt binnen het team, waardoor het vertrouwen in elkaar is afgenomen. Om dit project tot een goed einde te brengen hebben we besloten om de onenigheden op stil te zetten. 
