@@ -741,8 +741,8 @@ Week 7 is voor het hele team een drukke week geweest. Wij hadden ons ingeschreve
 De workshop zelf is heel interessant geweest. Er werd duidelijk vertelt hoe het proces tot 3d printen tot stand moet komen. Na een leuk idee te hebben bedacht en deze te hebben nagemaakt in 3d via programmas als tinkercad en cura3D, kan je deze opslaan op een SD kaart. Er werd ook duidelijk verteld welke instellingen met handigste waren en wat elke optie voor resultaat had op het eindproduct. Wij hebben ook zelf snel een 3d object gemaakt, deze gingen wij vervolgens bespreken, met de grote vraag of het mogelijk was om te printen. Dit was een vraag die je normaal niet zou stellen. De draad die wordt omgesmolten in de 3d printer heeft dus limitaties en kan niet elke hoek of elk figuur zomaar printen. Vooraf moet een duidelijk gedetailleerd plan aanwezig zijn, voor een perfect resultaat.
 
 ![workshop #1](http://i.imgur.com/ioYydOC.jpg)
-![workshop #2](http://i.imgur.com/rkJIQfq.jpg)
 
+![workshop #2](http://i.imgur.com/rkJIQfq.jpg)
 
 #####Aanpassingen prototype
 
