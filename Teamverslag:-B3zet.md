@@ -327,8 +327,231 @@ Onze aanpak was om van ieder teamlid 4 items te selecteren (door te markeren) di
 
 ### Week 2
 
-
 ##### Prototype
+
+Opdracht 1
+Laat de LED knipperen op de Q Edison én op de ingebouwde LED op een Arduino.
+
+// Pin 13 has an LED connected on most Arduino boards.
+// give it a name:
+int led = 13;
+
+// the setup routine runs once when you press reset:
+void setup() {
+  // initialize the digital pin as an output.
+  pinMode(led, OUTPUT);
+}
+
+// the loop routine runs over and over again forever:
+void loop() {
+  digitalWrite(led, HIGH);   // turn the LED on (HIGH is the voltage level)
+  delay(1000);               // wait for a second
+  digitalWrite(led, LOW);    // turn the LED off by making the voltage LOW
+  delay(1000);               // wait for a second
+}
+
+laat bij beiden de LED snel knipperen
+// Pin 13 has an LED connected on most Arduino boards.
+int led = 13;
+
+void setup() {
+   pinMode(led, OUTPUT);
+}
+
+void loop() {
+  digitalWrite(led, HIGH);   // turn the LED on (HIGH is the voltage level)
+  delay(100);               // wait for a second
+  digitalWrite(led, LOW);    // turn the LED off by making the voltage LOW
+  delay(100);               // wait for a second
+}
+
+laat bij beiden de LED een morse-code bericht uitzenden
+// Pin 13 has an LED connected on most Arduino boards.
+int led = 13;
+
+void setup() {
+   pinMode(led, OUTPUT);
+}
+
+
+
+
+
+
+
+void loop() {
+// DIT IS DE S  
+digitalWrite(led, HIGH);   // turn the LED on (HIGH is the voltage level)
+  delay(100);               // wait for a second
+  digitalWrite(led, LOW);    // turn the LED off by making the voltage LOW
+  delay(100);               // wait for a second
+
+  digitalWrite(led, HIGH);   // turn the LED on (HIGH is the voltage level)
+  delay(100);               // wait for a second
+  digitalWrite(led, LOW);    // turn the LED off by making the voltage LOW
+  delay(100);               // wait for a second
+
+  digitalWrite(led, HIGH);   // turn the LED on (HIGH is the voltage level)
+  delay(100);               // wait for a second
+  digitalWrite(led, LOW);    // turn the LED off by making the voltage LOW
+  delay(100);               // wait for a second
+
+// DIT IS DE O  
+  digitalWrite(led, HIGH);   // turn the LED on (HIGH is the voltage level)
+  delay(100);               // wait for a second
+  digitalWrite(led, LOW);    // turn the LED off by making the voltage LOW
+  delay(1000);               // wait for a second
+
+  digitalWrite(led, HIGH);   // turn the LED on (HIGH is the voltage level)
+  delay(100);               // wait for a second
+  digitalWrite(led, LOW);    // turn the LED off by making the voltage LOW
+  delay(1000);               // wait for a second
+
+  digitalWrite(led, HIGH);   // turn the LED on (HIGH is the voltage level)
+  delay(100);               // wait for a second
+  digitalWrite(led, LOW);    // turn the LED off by making the voltage LOW
+  delay(1000);               // wait for a second
+
+// DIT IS DE S  
+  digitalWrite(led, HIGH);   // turn the LED on (HIGH is the voltage level)
+  delay(100);               // wait for a second
+  digitalWrite(led, LOW);    // turn the LED off by making the voltage LOW
+  delay(100);               // wait for a second
+
+  digitalWrite(led, HIGH);   // turn the LED on (HIGH is the voltage level)
+  delay(100);               // wait for a second
+  digitalWrite(led, LOW);    // turn the LED off by making the voltage LOW
+  delay(100);               // wait for a second
+
+  digitalWrite(led, HIGH);   // turn the LED on (HIGH is the voltage level)
+  delay(100);               // wait for a second
+  digitalWrite(led, LOW);    // turn the LED off by making the voltage LOW
+  delay(100);               // wait for a second
+}
+
+wat zou je nodig hebben om de LEDs op de Q Edison en Arduino synchroon te laten knipperen? Elke student verzint en beschrijft één andere oplossing
+De connectie tussen de edison en de arduino duurt even, dus de code van de arduino zal meteen verschijnen en dus moet er een delay gemaakt worden. De edison kan dan een gewone timing aanhouden.
+
+Wat zijn de overeenkomsten en verschillen tussen de Q Edison en de Arduino? Elke student beschrijft één verschil of overeenkomt.
+Kjell: De connectie tussen de edison en de arduino duurt even, dus de code van de arduino zal meteen verschijnen en dus moet er een delay gemaakt worden. De edison kan dan een gewone timing aanhouden.
+
+Glenn: Ze hebben allebei inputs om iets in te kunnen laden.
+
+Als team: In welke situatie kies je voor een Q Edison, in welke voor een Arduino-gebaseerde oplossing?
+De connectie tussen de edison en de arduino duurt even, dus de code van de arduino zal meteen ````````verschijnen en dus moet er een delay gemaakt worden. De edison kan dan een gewone timing aanhouden.
+
+## Definition of Done
+Code voor het knipperen van de LED in de Arduino, met commentaar
+Uitleg: De standaard code beschrijft wanneer de leds aan of uit gezet kunnen worden. Door middel van een delay kunnen de leds aan of uit gezet worden. Dan begint de loop weer opnieuw.
+
+individueel: een korte beschouwing van wanneer jij voor een Arduino zou kiezen en waarom
+Kjell: Ik zou de arduino gebruiken voor mini prototypes en het aansturen van grotere apparaten.
+
+Glenn: Ik zou de arduino gebruiken voor het vergemakkelijken van kleine handelingen thuis. Het aanzetten van mijn pc, het openen en op slot doen van de voordeur, koffie zetten, verwarming aanzetten.
+
+Opdracht 2
+kijk op deze pagina: http://playground.arduino.cc/Main/InterfacingWithHardware
+kijk op deze pagina: https://www.sparkfun.com/categories/23?sort_by=popular&per_page=250
+kies per persoon vijf concrete sensoren om te verkennen. Beschrijf wat ze kunnen en wat je ermee zou kunnen voor jouw concept.
+
+kies als team een set sensoren om te kopen
+
+## Definition of done
+Kjell
+1.
+MPR121QR2 IC en fabrikant
+$14.95
+touch
+II
+fucked up - best redelijke nauwkeurig, behalve voor dikke vingers
+Pressure plates die weten wanneer je je bed uitstapt
+2.
+SEN-12642 ROHS en fabrikant
+$10.95
+sound
+III
+nauwkeurigheid is lastig, heeft met frequentie en afstand te maken van de arduino en het geluid
+Geluid van de douche zorgt ervoor dat de arduino kan beginnen. Nadat het geluid van de douche is gestopt berekent de arduino de tijd die nog over is tot moment van vertrek. Hier zal hij op inspelen.
+
+3.
+DEV-12081 ROHS
+
+weather
+I
+De nauwkeurigheid van de weather shield module is goed, de verschillende elementen geven een redelijk exacte lijst aan data.
+De weather shield module kan in samenwerking met de temperatuur module tijd berekenen die de gebruiker nodig heeft
+4.
+SEN-13007
+$31.95
+fingerprint - scan
+I
+De nauwkeurigheid van de fingerprint is hoog. Leest alleen persoonlijke afdrukken
+5.
+SEN-12804
+$54.95
+color camera
+II
+De nauwkeurigheid van de color comera is redelijk.
+Hij kan zien of je boterhammen aan het rotten zijn.
+Glenn
+1.
+PIR Motion Sensor (JST)
+$9.95
+beweging
+|
+Zeer nauwkeurig bij lichte bewegingen, heeft verder met de afstand van de adruino te maken.
+Beweging voor de koelkast waardoor je een reminder krijgt.
+2.
+Temperature Sensor - TMP36
+$1.50
+Temperatuur
+||
+nauwkeurig en eenvoudig in gebruik en hoeft niet gekalibreerd te worden.
+Meet de temperatuur buiten waarbij de adruino advies kan geven over wat je voor drinken mee moet nemen.
+3.
+Geophone - SM-24
+$59.95
+Meet grondtrillingen/aardbevegingen
+||
+nauwkeurig en hoeft niet gekalibreerd te worden.
+Energie kan gebruikt worden om de adruino te laten werken..
+
+4.
+SparkFun RGB Light Sensor - ISL29125
+$7.95
+Reageert op licht
+|
+nauwkeurig en hoeft niet gekalibreerd te worden.
+Kan reageren op wanneer het licht aan gaat in de kamer.
+5.
+Magnetic Door Switch Set
+$2.95
+Reageert op wanneer een deur open of dicht is.
+||
+nauwkeurig en hoeft niet gekalibreerd te worden.
+Kan weergeven wanneer iemand zijn eten uit de koelkast heeft meegenomen (wanneer de koelkast voor het laatst open is geweest).
+
+Annop
+
+1. Force sensitive Resistor 0.5”
+-variabele weerstand, registreert van 100g-10kg druk
+- $6.95
+- druksensor
+- rating
+- nauwkeurigheid
+- hoe werkt t samen met je concept?
+
+https://github.com/buimf/ubipsych/issues 
+ZX distance and gesture sensor XYZ interactive
+
+https://www.sparkfun.com/products/9088
+mini photocell $1.50
+
+https://www.sparkfun.com/products/12650 
+heart rate monitor $1,95
+
+https://www.sparkfun.com/products/10289
+tilt sensor AT407
 
 ##### Test
 
