@@ -583,10 +583,9 @@ Verwerkt in onderstaande reflectie
 Human centered design is gericht op ons als mens en de begrijpbaarheid. Het is zowel gebaseerd op de fysieke en psychische behoefte van de mens/gebruiker, en geeft de gebruiker de gelegenheid om te presteren op het hoogste niveau. Human factors draait om objecten en de omgeving van de mens en hoe zij deze informatie verwerken. Bij neuro ethologie wordt er gekeken naar de hersenen en hoe prikkels van buitenaf worden omgezet naar neurale codes. Semiotiek gaat over het gebruik van tekens en symbolen en de betekenis daarvan die door de mensen gezamenlijk zijn afgesproken, je leert het dus aan als mens.
 Affordance gaat om de meerwaarde tussen een object en zijn omgeving en de relatie tussen de mens die gestimuleerd moet worden door het object om tot een bepaalde actie over te gaan. Een goed voorbeeld is een deurklink waarbij er van je gevraagd wordt om het te duwen of draaien.
 
-
 ##### Ontwerpen
 
-
+Verwerkt in onderstaande reflectie
 
 
 ### Week 3
