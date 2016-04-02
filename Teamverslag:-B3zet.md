@@ -587,6 +587,53 @@ Affordance gaat om de meerwaarde tussen een object en zijn omgeving en de relati
 
 Verwerkt in onderstaande reflectie
 
+##### Reflectie
+
+Reflectie week 2 prototype en testen
+
+Prototype
+Deze week zijn wij van concept overgestapt. De heren die het nieuwe concept bedacht hadden waren niet aanwezig. Ook was het nieuwe concept niet doorgecommuniceerd. In overleg met de docenten hebben wij besproken een nieuwe conceptrichting te pakken en hiermee verder te gaan. Jordy en Justin hadden het concept: daten - erotische thuissessie bedacht. Justin heeft alles na dit concept niet meer kunnen deelnemen aan onze groep, aangezien hij stage ging lopen. Jordy was deze week in Maastricht als begeleider voor de excursie 1ste jaars. Annop heeft zich deze week ook als nieuw lid bij de groep gevoegd.
+
+Het concept waar wij ons nu op willen richten is het volgende: wakker worden -  geen ontbijt. 
+
+In de tweede les van prototype hebben wij onderzoek gedaan naar welke sensoren we mogelijk kunnen gebruiken voor ons concept. Een aantal voorbeelden van welke ons nuttig lijken voor het concept waren een bewegingssensor, temperatuursensor en een lichtsensor. 
+
+Deze sensoren zouden kansen kunnen creeëren voor ons concept. Zo kan de bewegingssensor kunnen detecteren wanneer iemand wakker is, of opstaat sochtends. De temperatuur sensor kan detecteren of iemand wakker is door dat de douche wordt aangezet bijvoorbeeld, of zelfs reistijd berekenen of uitval van ov bekijken als het gevroren heeft. De lichtsensor kan hierin een vervanging zijn van de rest door te meten of er lichten worden aangezet in huis, je zet het licht aan als hij wakker wordt. 
+
+Vervolgens hebben we na het onderzoek naar verschillende sensoren besproken welke toepasbaar zouden kunnen zijn binnen ons concept. Onze voorkeur voor het eerste prototype ging uit naar de druksensor, omdat het intuïtief is en mensen het gewend zijn hun wekker uit te schakelen. Studenten hebben sochtends vaak geen structuur en zijn heel chaotisch. Elke student zet sochtends zijn wekker en deze moet hij ook uitzetten. Dit is een patroon dat iedere student elke schooldag herhaalt (als hij sochtends vroeg naar school gaat). Hij heeft zichzelf aangeleerd of misschien wel van andere geleerd dat hij een wekker moet zetten, hij maakt hierbij gebruik van zijn cognitieve functies. Wij willen voor ons concept onderzoeken hoe wij de student sochtends structuur kunnen bieden, zodat hij rustiger (zowel mentaal als fysiek) zijn dag kan beginnen. Deze sensoren kunnen hierbij een uitkomst bieden voor het creëren van meer structuur in hun ochtendroutines.
+
+Testen
+Uit het prototype hebben wij gehaald dat we graag willen onderzoeken hoe de ochtend van een student eruit ziet. Dit is een handige test om te kijken op welke manier wij de student structuur kunnen bieden. Hiervoor zijn wij in de testles gezamenlijk bezig geweest met het opstellen van de ideale testruimte. Deze testruimte hebben wij uitgetekend in de meest ideale omgeving met daarbij het mentaal model. Het complete plaatje geeft een overzicht wat de belangen zijn van onze doelgroep (studenten). Bij het maken van de testruimte hebben we gezamenlijk gekeken wat wij 's ochtends zoal doen en deze overeenkomsten verwerkt in onze testruimte. Ook willen wij met deze testruimte testen hoe ons prototype zou communiceren om de student wakker te krijgen en hoe de informatie die wij willen overbrengen het best tot zijn recht komt.
+
+![](http://i.imgur.com/eyqBbVX.jpg )
+![](http://i.imgur.com/zl5njxC.jpg)
+
+Ook hebben we een video bekeken over betrouwbaarheid, validiteit en vooroordelen van onderzoeken. Dus wanneer is een experiment consequent of niet? Opzoek naar overeenkomsten in je experiment en verschillende uitkomsten op hetzelfde experiment van verschillende doelgroepen. De test maken we betrouwbaar door per deelnemer op te schrijven wat hun ochtend routine is. Daarna doorlopen zij hetzelfde scenario binnen dezelfde ruimte. De test wordt uiteindelijk gehouden met twee CMD studenten. De factoren die daarin kunnen veranderen zijn: voorbereiding voor in de ochtend, wijzigingen van het schoolrooster, notificaties op hun mobiel (facebook, whatsapp etc) en tijden van het openbaar vervoer.
+
+Aan het einde van de les hebben we de keuze gemaakt voor 3d print workshop. Tijdens deze workshop willen wij een case kunnen ontwerpen voor ons concept en hoe we dit verder kunnen gebruiken voor andere concepten in de toekomst. Verder kijken we naar de mogelijkheden en nadelen, als dit dus niet mogelijk is gaan we opzoek naar een alternatief.
+
+Analyse
+Tijdens analyse hebben we les gehad over gewaarwording en perceptie, en het begrip cognitie. Het was in het begin wat vaag maar na ons verder ingelezen te hebben werd het wel duidelijk. We weten nu dat gewaarwording het waarnemen van aspecten die meetbaar zijn en bij perceptie komt besluitvorming kijken. Perceptie is in de mentale ruimte en gewaarwording in de fysieke ruimte.Cognitie is het lerend vermogen, dus informatie kunnen interpreteren. Binnen onze doelgroep is dit dus het vaste patroon wat de student heeft aangeleerd. 
+
+Het is dus slim om stil te staan bij de aangeleerde patronen als we gaan kijken naar een doelgroep. Helaas hadden we de test al gedaan, voordat we deze les kregen. Toch is het goed om bij experimenten stil te staan bij deze begrippen.
+
+![](http://i.imgur.com/mPIalq8.jpg), uit deze test zou dus komen dat ik ⅔ creatief ben in mijn rechter hersenkwab. Of dit nu een fabel of feit is, is een raadsel. Volgens Rob is het belangrijk een mening van iemand niet meteen aan te nemen. Kijk goed naar de mening en de onderbouwing, hoe kan het anders, valt daar ook iets voor te zeggen? Dat is de enige manier waarop je je bewust kan zijn over bepaalde onderwerpen of factoren.
+
+Ontwerpen
+Tijdens de ontwerples hebben wij geprobeerd om een mentaal model te maken. Dit liep niet heel soepel , want we wisten niet precies wat dit inhield. Wij hebben een eerste versie gemaakt, wat uiteindelijk een stroomdiagram bleek te zijn.
+
+Stroomdiagram:
+![](http://i.imgur.com/io9eNQE.jpg)
+
+Met behulp van dit model en in overleg met de docenten hebben wij een beter mentaal model neergezet wat hier te zien is:
+
+Mentaal model:
+![](http://i.imgur.com/zl5njxC.jpg)
+
+Door het mentaal model te maken , zijn we ons meer bewust geworden over de achterliggende redenen van de student. Zijn reden waarom hij bepaalde keuzes maakt, dit niet voor iedereen even duidelijk zullen zijn.
+
+Door het begin en doelsituatie uit te schrijven hebben we meer duidelijkheid kunnen krijgen in ons onderwerp en hoe we de doelgroep willen helpen. Door verschillende testopstellingen te formuleren weten we welke sensoren we kunnen gebruiken en uit kunnen testen: bewegingssensor voor in de koelkast, geluidssensor die het geluid van de douche herkent en deurmat pressure plate die weet wanneer de student vertrekt.
+
 
 ### Week 3
 
