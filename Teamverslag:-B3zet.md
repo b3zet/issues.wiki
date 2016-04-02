@@ -731,3 +731,17 @@ Verder hebben we gekeken hoe we ons verder gingen voorbereiden op de eindexposit
 
 #####Wat ging er goed en wat kan beter?
 Het verdelen van de taken was soepel verlopen. Er werden afspraken gemaakt om de opdrachten en bijbehorende reflecties af te ronden. Helaas konden we door omstandigheden geen unanieme deadline stellen, waardoor ieder zijn eigen deadline had aangegeven. Echter, werden ook deze deadlines niet door iedereen aangehouden. In het vervolg zou ik een samenwerkingsovereenkomst willen opstellen waarin staat aangegeven wat de gevolgen zijn indien de afspraken niet worden nagekomen. Hiermee creëer je de mogelijkheid om een deel van het probleem af te kaderen. Uiteindelijk heeft dit voor wat onenigheden veroorzaakt binnen het team, waardoor het vertrouwen in elkaar is afgenomen. Om dit project tot een goed einde te brengen hebben we besloten om de onenigheden op stil te zetten. 
+
+#### Week 7
+
+Week 7 is voor het hele team een drukke week geweest. Wij hadden ons ingeschreven voor de workshop 3d printen, omdat dit eventueel konden gebruiken om een case te maken voor ons prototype. Helaas was deze workshop redelijk laat gepland en hebben wij uiteindelijk geen case kunnen maken met 3d printen. 
+
+#####De workshop
+
+De workshop zelf is heel interessant geweest. Er werd duidelijk vertelt hoe het proces tot 3d printen tot stand moet komen. Na een leuk idee te hebben bedacht en deze te hebben nagemaakt in 3d via programmas als tinkercad en cura3D, kan je deze opslaan op een SD kaart. Er werd ook duidelijk verteld welke instellingen met handigste waren en wat elke optie voor resultaat had op het eindproduct. Wij hebben ook zelf snel een 3d object gemaakt, deze gingen wij vervolgens bespreken, met de grote vraag of het mogelijk was om te printen. Dit was een vraag die je normaal niet zou stellen. De draad die wordt omgesmolten in de 3d printer heeft dus limitaties en kan niet elke hoek of elk figuur zomaar printen. Vooraf moet een duidelijk gedetailleerd plan aanwezig zijn, voor een perfect resultaat.
+
+#####Aanpassingen prototype
+
+Wij hebben deze week ook wat aanpassingen gedaan aan het prototype. De sensor die wij wilde gebruiken om de timer te starten werkte voorheen helaas niet. Voorheen begon de timer namelijk al te lopen, zodra de arduino het programma had ingeladen. Dit hebben wij kunnen veranderen , zodat de druksensor zorgt dat de timer begint. (Als simulatie dat de student zijn bed uitstapt). De timer stopt weer als het rode lampje begint te knipperen!
+
+Wij hebben evenals week 6, de taken verdeeld om het verslag helemaal af te maken en te zorgen dat wij een mooi eindproduct hebben om te kunnen laten zien op de expo. Helaas, weer door omstandigheden en afspraken die niet worden nagekomen, hebben wij wat met deze planning moet schuiven. Het verdelen van de taken en het vertrouwen kunnen geven dat mensen iets afmaken, is een groot punt. Het is daarom voor het gehele team een leerproces geweest. Een verdrag met gevolgen is hier een goede oplossing voor en wij gaan hard ons best doen om een mooi eindproduct neer te zetten. 
