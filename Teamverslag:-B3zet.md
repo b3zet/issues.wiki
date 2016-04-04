@@ -635,21 +635,7 @@ Door het begin en doelsituatie uit te schrijven hebben we meer duidelijkheid kun
 
 ### Week 3
 
-####Analyse & Reflectie
-In week 3 probeerden we een testbaar prototype op te leveren. Hiervoor moesten we weten wat we gingen testen en hoe we dit gingen testen. We gingen testen of we met de arduino een serie lampjes konden laten aflopen op het moment dat dit getriggerd werd door een sensor. Dit hebben we in de kas getest met de arduino aan een laptop.
-
-We hadden eerder in de conceptfase al bedacht dat we iets gingen ontwerpen om studenten minder stressvol wakker te laten worden. Aanvankelijk was het idee om een display de informatie van de roosters van studenten en agenda’s tegen informatie van het OV aan te houden. Achteraf bleek dat we geen display moesten gebruiken. Op deze manier kwamen we op het idee van kleuren, dus lampjes met groene, rode en multi-kleur. Ons apparaat  helpt met time-management in de ochtend. We wilden testen wat de beste manier zou zijn om het apparaat te laten communiceren naar de wakker wordende student. Dit om de orientatie van onze oplossing wat gerichter te maken en aangezien we ook geen totaaloplossing wilden bieden, maar tot het inzicht waren gekomen dat fijn wakker worden ook het tijdsmanagement in de ochtend beinvloedt. Ook hebben we stilgestaan bij de eventuele problemen waar de gebruiker tegen aan kon lopen. Triggers zouden genegeerd of niet geactiveerd kunnen worden als we die onstrategisch zouden plaatsen. 
-
-Onze eerste voorspelling was dat een display het beste zou werken. We zouden hier zowel tijd op kunnen weergeven, als een weergave van de taak die op dat moment werd aanbevolen om uit te voeren. Dit was op dat moment nog niet volledig testbaar, gezien we nog niet genoeg kennis hadden om het display in zo’n korte tijd te programmeren.
-
-
-Na het analyseren van de testgegevens, kwamen we tot de conclusie dat bepaalde zaken mee wogen waar we in eerste instantie geen rekening hadden gehouden. De persoonlijke voorkeuren van de student wogen mee, maar verrassend genoeg ook de gevolgen van het missen van de vertrek-deadline en haalbare alternatieve opties. Zo betekende het voor Annop dat als hij de verbinding miste, hij een half uur tot drie kwartier vertraging zou hebben. Kjell deed meer op zijn gemak en maakte rustig zijn meeste taken af, terwijl hij wist dat als hij zijn verbinding miste, de volgende 10 minuten later zou zijn. Hij zou nog steeds op tijd arriveren. We hebben tijdens het ontwerp van ons prototype niet gedacht dat dergelijke voorkennis van de studenten over vertrektijden, de effectiviteit van ons apparaat zou beïnvloeden op hoe zij nadachten. Omdat dit onze eerste test was, kwamen we dit nu pas te weten.
-
-Een inzicht dat we uit de test kregen was dat studenten dusdanig in  gedrag van elkaar kunnen verschillen dat er een andere aanpak nodig is op maat, en dat voorkennis over alternatieven om op tijd te komen ook invloed heeft op het gedrag sochtends. Tevens hadden we nu een normale stopwatch en timer gebruikt en moest in een enkele oogopslag meer informatie duidelijk worden. Hier gingen we verder over na denken waardoor we het multicolor lampje gingen gebruiken in meerdere kleuren, door die te verbinden aan categorieen.
-
-
-
-##### Prototype
+#### Prototype
 
 We hebben een timer gebouwd met arduino. Eerst liepen we nog tegen een probleem aan waarbij de timer met ogenschijnlijk willekeurige sprongen omlaag bleef gaan in het negatieve. Het bleek dat we een andere versie van een stukje code moesten gebruiken waardoor dit werd voorkomen. Het probleem lag hem tevens in de rekensnelheid van de arduino waardoor hij veels te snel aftelde.
 
@@ -662,7 +648,7 @@ De variabele die we maten was de tijd die een persoon er daadwerkelijk over deed
 - Controlled
 De gecontroleerde variabele was de tijd waarin gemeten werd (seconden) middels een aflopende timer. Dit maten we zowel zonder- als met het gebruik van de timer. De gecontroleerde variabelen waren het totaalpakket aan taken wat in de ochtend werd uitgevoerd, wat de student zou doen als hij dit op zijn eigen tempo kon doen zonder iets te missen.
 
-##### Test
+#### Test
 
 Uitvoering
 
@@ -717,9 +703,7 @@ Stappen Kjell:
 
 02:00
 
-##### Analyse
-
-##### Ontwerpen
+#### Ontwerpen
 
 Vragen:
 * Bereid je je nog voor op de volgende dag? 
@@ -752,6 +736,19 @@ Partners & Concurrenten
 * Apple Calender 
 
 Hoe draagt een goede nachtrust bij aan de structuur van de student?
+
+####Analyse & Reflectie
+In week 3 probeerden we een testbaar prototype op te leveren. Hiervoor moesten we weten wat we gingen testen en hoe we dit gingen testen. We gingen testen of we met de arduino een serie lampjes konden laten aflopen op het moment dat dit getriggerd werd door een sensor. Dit hebben we in de kas getest met de arduino aan een laptop.
+
+We hadden eerder in de conceptfase al bedacht dat we iets gingen ontwerpen om studenten minder stressvol wakker te laten worden. Aanvankelijk was het idee om een display de informatie van de roosters van studenten en agenda’s tegen informatie van het OV aan te houden. Achteraf bleek dat we geen display moesten gebruiken. Op deze manier kwamen we op het idee van kleuren, dus lampjes met groene, rode en multi-kleur. Ons apparaat  helpt met time-management in de ochtend. We wilden testen wat de beste manier zou zijn om het apparaat te laten communiceren naar de wakker wordende student. Dit om de orientatie van onze oplossing wat gerichter te maken en aangezien we ook geen totaaloplossing wilden bieden, maar tot het inzicht waren gekomen dat fijn wakker worden ook het tijdsmanagement in de ochtend beinvloedt. Ook hebben we stilgestaan bij de eventuele problemen waar de gebruiker tegen aan kon lopen. Triggers zouden genegeerd of niet geactiveerd kunnen worden als we die onstrategisch zouden plaatsen. 
+
+Onze eerste voorspelling was dat een display het beste zou werken. We zouden hier zowel tijd op kunnen weergeven, als een weergave van de taak die op dat moment werd aanbevolen om uit te voeren. Dit was op dat moment nog niet volledig testbaar, gezien we nog niet genoeg kennis hadden om het display in zo’n korte tijd te programmeren.
+
+
+Na het analyseren van de testgegevens, kwamen we tot de conclusie dat bepaalde zaken mee wogen waar we in eerste instantie geen rekening hadden gehouden. De persoonlijke voorkeuren van de student wogen mee, maar verrassend genoeg ook de gevolgen van het missen van de vertrek-deadline en haalbare alternatieve opties. Zo betekende het voor Annop dat als hij de verbinding miste, hij een half uur tot drie kwartier vertraging zou hebben. Kjell deed meer op zijn gemak en maakte rustig zijn meeste taken af, terwijl hij wist dat als hij zijn verbinding miste, de volgende 10 minuten later zou zijn. Hij zou nog steeds op tijd arriveren. We hebben tijdens het ontwerp van ons prototype niet gedacht dat dergelijke voorkennis van de studenten over vertrektijden, de effectiviteit van ons apparaat zou beïnvloeden op hoe zij nadachten. Omdat dit onze eerste test was, kwamen we dit nu pas te weten.
+
+Een inzicht dat we uit de test kregen was dat studenten dusdanig in  gedrag van elkaar kunnen verschillen dat er een andere aanpak nodig is op maat, en dat voorkennis over alternatieven om op tijd te komen ook invloed heeft op het gedrag sochtends. Tevens hadden we nu een normale stopwatch en timer gebruikt en moest in een enkele oogopslag meer informatie duidelijk worden. Hier gingen we verder over na denken waardoor we het multicolor lampje gingen gebruiken in meerdere kleuren, door die te verbinden aan categorieen.
+
 
 ### Week 4 
 > ### VACATIONEN
