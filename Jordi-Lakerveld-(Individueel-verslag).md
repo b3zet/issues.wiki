@@ -300,7 +300,7 @@ Mother is niet meer afhankelijk van de meegeleverde sensoren maar krijgt de info
 ###### Mother (of the future v.2)
 Mother wordt door middel van augmented reality geprojecteerd op een interactieve lens waarbij ze je door verschillende processen heen begeleid.
 
-Wat wij mogelijk nu aan ons concepten kunnen veranderen is om het concept niet afhankelijk te maken van sensoren die gekoppeld kunnen worden aan een arduino, maar sensoren in de omgeving die reageren op bijvoorbeeld de ingebrachte chip. Nieuws wat we in de gaten moeten houden zijn o.a. de voortgang van gamification en de toetreding naar een paspoort in de vorm van een chip. 
+Wat wij mogelijk nu aan ons concept kunnen veranderen is om het concept niet afhankelijk te maken van sensoren die gekoppeld kunnen worden aan een arduino, maar sensoren in de omgeving die reageren op bijvoorbeeld de ingebrachte chip. Nieuws wat we in de gaten moeten houden zijn o.a. de voortgang van gamification en de toetreding naar een paspoort in de vorm van een chip. 
 
 
 ## Week 4
