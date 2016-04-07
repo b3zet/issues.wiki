@@ -319,9 +319,15 @@ Wel ga ik deze opdracht gebruiken voor mijn DesignThis! opdracht, waarbij ik een
 
 #### Testen
 
+> zie labreport
+
 #### Analyse
 
+> zie labreport
+
 #### Ontwerpen
+
+> zie teamverslag
 
 ## Week 6
 
