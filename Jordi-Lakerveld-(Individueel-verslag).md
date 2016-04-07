@@ -249,6 +249,8 @@ Door middel van een klik op een button gaat er een timer lopen. Deze timer gaan 
 
 #### Testen
 
+> zie labreport
+
 #### Analyse
 
 ##### Waarom is het van belang om kennis te hebben over de functies van “menselijke” communicatie? Welke vakgebieden houden zich bezig met communicatie?
@@ -286,7 +288,7 @@ Sociale media (zoals Facebook) beïnvloeden de verbondenheid doordat het bereik 
 
 #### Ontwerpen
 
-###### Vul het vacuum. Elke student verkent ten minste één ander IoT product en vertelt kort hoe het zich verhoudt met jullie concept.
+##### Vul het vacuum. Elke student verkent ten minste één ander IoT product en vertelt kort hoe het zich verhoudt met jullie concept.
 
 Mother. Dit concept zorgt ervoor dat je meer structuur in je leven kunt bieden. Aan de hand van sensoren en een interface kun je vrijwel alles bijhouden. Hoe vaak je je tanden poets, wanneer de deur open gaat, wanneer je je pil moet innemen, wat je slaappatroon is, hoeveel je drinkt, etc. De basis van dit concept vinden we terug in onze takenplanner. De bedoeling is dat hij aangeeft hoeveel tijd je nog over hebt voordat je iets moet gaan doen. Door de koppeling met Google Agenda geeft de takenplanner aan in welke categorie je nog iets moet doen zodat jij je herinnert wat het was. 
 
