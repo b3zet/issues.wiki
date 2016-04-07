@@ -153,14 +153,14 @@ We hebben besloten om nog geen conclusie te trekken voor de testcase, omdat we e
 
 #### Prototype
 
-###### Wat zijn de overeenkomsten en verschillen tussen de Q Edison en de Arduino? Elke student beschrijft één verschil of overeenkomt.
+##### Wat zijn de overeenkomsten en verschillen tussen de Q Edison en de Arduino? Elke student beschrijft één verschil of overeenkomt.
 De Q-edison is niet toegangelijk gemaakt om extra sensoren toe te voegen en de Arduino wel. 
 De overeenkomst is dat beide programmeerbaar zijn. De Q-edison heeft daarentegen wel meer beperkingen dan de Arduino. 
 
-###### Een korte beschouwing van wanneer jij voor een Arduino zou kiezen en waarom.
+##### Een korte beschouwing van wanneer jij voor een Arduino zou kiezen en waarom.
 Ik zou een Arduino kiezen als ik een concept zou willen uitwerken waar bepaalde functies moeten worden geautomatiseerd of via een computer moeten worden bestuurd. Daarnaast kan je een Arduino laten fungeren als prototypen om bepaalde situaties te simuleren zoals we binnen dit vak doen. 
 
-###### Een omschrijving van de mogelijkheden en functies van víjf sensoren
+##### Een omschrijving van de mogelijkheden en functies van víjf sensoren
 
 * LinkSprite JPEG Color Camera TTL Interface - 2MP SEN-12804 
 * $54.95
@@ -175,7 +175,6 @@ Ik zou een Arduino kiezen als ik een concept zou willen uitwerken waar bepaalde 
 * Twee sterren
 * Redelijk nauwkeurig
 * Kan gebruikt worden om te bepalen wanneer jij onder de douche staan en hoe veel tijd je nog over hebt.
-
 
 * Magnetic Door Switch Set - COM-13247
 * $2.95
@@ -202,13 +201,13 @@ Ik zou een Arduino kiezen als ik een concept zou willen uitwerken waar bepaalde 
 
 #### Analyse
 
-######Waarom is het van belang om te weten over welke cognitieve functies mensen beschikken?
+##### Waarom is het van belang om te weten over welke cognitieve functies mensen beschikken?
 Door je te verdiepen in de cognitieve functies krijg je meer inzicht in de gedragen, kennis, begrippen en geheugen van een gebruiker. Als ontwerper kun je hier je voordeel mee doen om de gebruiker een zo positief mogelijke ervaring mee te geven.  
 
-######Is er een analogie met User Interface Design?
+##### Is er een analogie met User Interface Design?
 User interface design speelt zich af in het onbewuste. Door je goed te verdiepen in de cognitieve functies van je doelgroep kun je mogelijke pijnpunten binnen je ontwerp vermijden. 
 
-######Welke cognitieve functies kun je benoemen? Kun je een rangorde aanbrengen in belangrijkheid m.b.t. CMD? B.v.Hoe verhoudt cognitie zich tot zoiets als Product Design.
+##### Welke cognitieve functies kun je benoemen? Kun je een rangorde aanbrengen in belangrijkheid m.b.t. CMD? B.v.Hoe verhoudt cognitie zich tot zoiets als Product Design.
 1.	Leervermogen
 2.	Verwerken van informatieprocessen 
 3.	Geheugen
@@ -218,24 +217,24 @@ User interface design speelt zich af in het onbewuste. Door je goed te verdiepen
 
 Bij product design worden producten zodanig ontworpen dat het aansluit bij de gebruiker. Bij een goed product hoeft er geen intelligentie aan te pas te komen en neemt het menselijk inzicht het over. Ik zou geen heldere rangorde kunnen aangeven voor een algemene CMD-richtlijn. Het verschilt per opdracht. Als je een een e-learning platform aan het ontwerpen bent dan is het het leervermogen belangrijk. Ben je de belastingaangifte aan het versimpelen voor bijvoorbeeld studenten dan speelt taal waarschijnlijk een grotere rol. Uiteraard moet je rekening houden met alle cognitieve functies als ontwerper zijnde, maar wat belangrijker is hangt af van de context.  
 
-###### Kun je het verschil uitleggen tussen een Mentaal model en Conceptueel Model in relatie tot CMD?
+##### Kun je het verschil uitleggen tussen een Mentaal model en Conceptueel Model in relatie tot CMD?
 Het conceptuele model is het model hoe je denkt dat het product gebruikt zal worden. Het mentale model is hoe het product uiteindelijk wordt gebruikt. 
 
-###### Perceptie legt een FILTER over onze waarneming (niet alles wat waar te nemen valt kunnen we ook daadwerkelijk voelen/horen/zien). Geldt een dergelijk probleem ook voor onze cognitieve functies?
+##### Perceptie legt een FILTER over onze waarneming (niet alles wat waar te nemen valt kunnen we ook daadwerkelijk voelen/horen/zien). Geldt een dergelijk probleem ook voor onze cognitieve functies?
 Ja, ook de cognitieve functies hebben zo hun beperkingen. Niet iedereen heeft bijvoorbeeld hetzelfde leer- of denkvermogen dus je zult goed onderzoek moeten doen naar de doelgroep om deze filter weg te nemen bij het gebruik van je product.
 
-###### Ken je multimedia uitingen die zijn gebaseerd op inzichten die direct voortvloeien uit kennis van COGNITIEVE functies van de MENS?
+##### Ken je multimedia uitingen die zijn gebaseerd op inzichten die direct voortvloeien uit kennis van COGNITIEVE functies van de MENS?
 Er zijn veel verschillende multimedia uitingen die je bijvoorbeeld laten nadenken over bepaalde aspecten uit het leven. Kunstenaars bijvoorbeeld proberen vaak je onderbewustzijn te prikkelen. 
 
-###### Wat is volgens jouw de betekenis van het fenomeen laterisatie van het brein voor ontwerpers?
+##### Wat is volgens jouw de betekenis van het fenomeen laterisatie van het brein voor ontwerpers?
 Laterisatie is de neurologische ontwikkeling van de hersenen. Hierin wordt bepaald welke specialisaties de linker- en rechterhersenhelft krijgen. Tenzij ontwerpers de macht hebben om de linker- of rechterhersenhelft aan te sturen zie ik geen optie om te ontwerpen op basis van laterisatie van het brein. Wellicht dat ik hier nog verder onderzoek moet naar doen om dit soort conclusies te trekken. Als er bepaalde inzichten zijn over wat de linkerhelft en rechterhelft aanroept dan kunnen ontwerpers hier wel op inspelen. 
 
 #### Ontwerpen
-**Probleem:** Studenten hebben s’ochtends te weinig tijd over om nog te ontbijten
-**Beginsituatie:** Studenten kunnen s’ochtends soms geen prioriteit stellen aan het onbijt en gaan liever wat langer douchen/slapen. Met als gevolg dat je op een lege maag op school komt en geld moet uitgeven bij de veel te dure Spar. 
-**Doelsituatie:** Een student die s’ochtends gestructureerd en tevreden de deur uit gaat met een volle maag.
+* **Probleem:** Studenten hebben s’ochtends te weinig tijd over om nog te ontbijten
+* **Beginsituatie:** Studenten kunnen s’ochtends soms geen prioriteit stellen aan het onbijt en gaan liever wat langer douchen/slapen. Met als gevolg dat je op een lege maag op school komt en geld moet uitgeven bij de veel te dure Spar. 
+* **Doelsituatie:** Een student die s’ochtends gestructureerd en tevreden de deur uit gaat met een volle maag.
 
-Een mogelijke testopstelling zou kunnen zijn om de studenten een ochtendschema te geven en kijken of er verbetering is aangebracht. 
+* Een mogelijke testopstelling zou kunnen zijn om de studenten een ochtendschema te geven en kijken of er verbetering is aangebracht. 
 
 
 ## Week 3
