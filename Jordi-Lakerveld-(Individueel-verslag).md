@@ -238,15 +238,57 @@ Laterisatie is de neurologische ontwikkeling van de hersenen. Hierin wordt bepaa
 
 
 ## Week 3
-> ### In week 2 heeft mijn team een aantal knopen moeten doorhakken. De probleemstelling van "drankje in de bar --> erotische thuissessie" is vervallen doordat het vrij lastig was om een gecontroleerd experiment hiervoor op te zetten. De nieuwe probleemstelling waarmee we verder gaan is: wakker worden - geen ontbijt.
 
 #### Prototype
+
+Door mijn begeleidersreis in Maastricht ben ik even uit het UbiPsych proces geweest. Kjell en Annop hebben mij deze les bijgepraat over de voortgang van het project, waarbij me werd verteld dat er is gekozen voor een andere probleemstelling. Dit vond ik een goede keuze geweest omdat het concept wat Justin en ik hadden gekozen te ingewikkeld was om een gecontroleerde experiment uit te zetten. 
+
+Wat we vandaag hebben gedaan is het maken van een prototype. De opdracht voor de sensoren laten we momenteel voor wat het is omdat hier onze prioriteit nu ligt.
+Door middel van een klik op een button gaat er een timer lopen. Deze timer gaan we gebruiken om LED lampjes op basis van tijd te laten branden. Het kostte even wat tijd maar uiteindelijk was het Kjell en Annop gelukt om de timer te programmeren. Ik heb zelf weinig kunnen bijdragen aan het programmeren doordat Kjell en Annop hier beter in zijn.   
+
 
 #### Testen
 
 #### Analyse
 
+##### Waarom is het van belang om kennis te hebben over de functies van “menselijke” communicatie? Welke vakgebieden houden zich bezig met communicatie?
+
+Het is belangrijk om kennis te hebben over de functies van menselijk communicatie, omdat je door middel van communicatie een boodschap wilt overbrengen. Indien deze boodschap verkeerd of niet aankomt kom je voor problemen te staan. Als ontwerper ontkomen we niet aan communicatie. Doordat we iets ontwerpen wat voor andere mensen is bedoeld moet er goed worden nagedacht over de manier waarop jij wilt dat gebruiker het product gebruikt bijvoorbeeld.  Binnen vrijwel elk vakgebied komt communicatie aan te pas, want communicatie is er in verschillende vormen.
+
+##### Wat wordt verstaan onder het zender-ontvanger model & het signaal-ruis verhouding?
+De zender zend een boodschap uit (een code) waarbij de ontvanger de boodschap moet decoderen. Tussen deze weg kan er ruis ontstaan waardoor het signaal van de code niet overkomt zoals de zender dat bedoeld had. 
+
+##### Waarom is het concept RUIS van groot praktisch nut voor CMDers? Kun je voorbeelden noemen?
+Als je kunt achterhalen wat ruis veroorzaakt binnen het verzenden van je boodschap, kun je hier als ontwerper op inspelen. Bijvoorbeeld: Voor een opdracht bij interaction design moesten we een e-learning platform ontwerpen voor studenten. We onderzochten wanneer zij het meest zouden lezen: in het openbaar vervoer. Door dit inzicht kun je de context-of-use omschrijven en analyseren welke factoren van invloed zijn op het gebruik van de e-learning platform. Zo kan het zijn dat als je een oefentoets maakt in het OV de gebruiker de kans moet geven om het op pauze te zetten doordat de RET werknemer je kaartje komt controleren.
+
+##### Ben je instaat om de begrippen “Sensory Gap” en “Semantic Gap” te koppelen aan de “communicatieve aspecten” van moderne MULTIMEDIA.
+
+De sensory gap is de kloof tussen het object in de wereld en de informatie in een (digitale) beschrijving. De semantische gap is het gebrek aan overeenstemming van tussen de informatie die men kan halen uit visuele data en de interpretatie daarvan (Joshi, Li en Wang, 2008). http://infolab.stanford.edu/~wangz/project/imsearch/review/JOUR/datta.pdf
+De koppeling met communicatie aspecten is dat beide kloven ruis veroorzaken in de boodschap die verzonden wordt.
+
+##### Zijn het Zender-Ontvanger / Signaal-ruis model geschikt om deze aspecten van menselijke communicatie te kunnen verklaren/beïnvloeden?
+
+De modellen zijn slechts bedoeld om inzicht te bieden in het verloop van het proces. Om daadwerkelijk de aspecten van menselijke communicatie te verklaren heb je meer context nodig om het te toetsen. 
+
+##### Hoe beïnvloed de signaal-ruisverhouding de inter-menselijke communicatie? / Waarom is het van groot belang voor CMD professionals om dit onderscheid te maken?
+
+Als CMD-er is het belangrijk om alle ruis weg te nemen zodat het product gebruikt wordt zoals dat bedoeld was. De signaal-ruisverhouding tussen inter-menselijke communicatie verteld ons dat het verzonden signaal zwakker wordt indien de ruis niet weggenomen.
+
+
+##### Hoe versterken mensen hun onderlinge emotionele-verbondenheid & de emotionele-verbondenheid met de wereld om hun heen?
+
+Over het algemeen zoekt men sociale erkenning en gemeenschappelijke interesses om zich te binden aan de wereld om zich heen. Dit kan direct zijn zoals in de fysieke wereld waarin je contact zoekt met mensen waar je het wel/niet mee kunt vinden, maar ook (steeds meer) in de digitale wereld wordt de emotionele-verbondenheid gestimuleerd. 
+
+
+##### Hoe beïnvloeden Sociale-media de inter-menselijke emotionele-verbondenheid?
+
+Sociale media (zoals Facebook) beïnvloeden de verbondenheid doordat het bereik groter is dan je eigen fysieke wereld. Je kunt hierdoor verder kijken in de digitale wereld naar mensen waar je gedeelde passies/opvattingen/gedachtegangen/enzovoorts mee kunt delen. Daarnaast heb ik zelf ook ondervonden (net als vele andere) dat social media een sociale druk op je uitoefent. Je wordt continue geconfronteerd met aspecten uit het leven en reflecteert dit op jezelf. De emotionele-verbondenheid heeft dus ook een gevaar, waar wij als mens nog geen goede manier van omgang voor hebben gevonden. 
+
 #### Ontwerpen
+
+###### Vul het vacuum. Elke student verkent ten minste één ander IoT product en vertelt kort hoe het zich verhoudt met jullie concept.
+
+Mother. Dit concept zorgt ervoor dat je meer structuur in je leven kunt bieden. Aan de hand van sensoren en een interface kun je vrijwel alles bijhouden. Hoe vaak je je tanden poets, wanneer de deur open gaat, wanneer je je pil moet innemen, wat je slaappatroon is, hoeveel je drinkt, etc. De basis van dit concept vinden we terug in onze takenplanner. De bedoeling is dat hij aangeeft hoeveel tijd je nog over hebt voordat je iets moet gaan doen. Door de koppeling met Google Agenda geeft de takenplanner aan in welke categorie je nog iets moet doen zodat jij je herinnert wat het was. 
 
 ## Week 4
 
