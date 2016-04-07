@@ -311,6 +311,12 @@ Wat wij mogelijk nu aan ons concept kunnen veranderen is om het concept niet afh
 
 #### Prototype
 
+##### Laat je arduino automatisch reageren op commando's uit je computer. Gebruik de camera, twitter of IFTTT om je prototype aan te sturen én te laten reageren.
+
+We hebben dit enigszins geprobeerd te realiseren, maar kwamen er niet helemaal uit. Daardoor hebben we besloten om verder te werken aan ons huidige prototype en het concept verder uit te werken zodat we het kunnen tonen op de eindexpositie.
+
+Wel ga ik deze opdracht gebruiken voor mijn DesignThis! opdracht, waarbij ik een mini-drone ga proberen te hacken waarna het moet worden bestuurd vanaf de computer
+
 #### Testen
 
 #### Analyse
