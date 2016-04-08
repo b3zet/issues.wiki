@@ -367,6 +367,29 @@ Het verdelen van de taken was soepel verlopen. Er werden afspraken gemaakt om de
 
 #### Reflectie
 
+Deze week stond in het teken van het klaarmaken voor de expositie. Zoals eerder heeft Annop wederom de deadline niet gehaald en is de behuizing en de reflectie van week 3 niet af, met als gevolg dat we het vertrouwen verloren in zijn capabilities. Doordat de vorige vorm van communiceren niet heeft geholpen, waarbij werd aangekaart wat voor invloed zijn gedrag had op het project, ben ik nu voor de versie gegaan waarin een ultimatum wordt gesteld. In overleg met Kjell heb ik besloten om Annop de allerlaatste deadline te geven waar alles tip top in orde moet zijn. Zondag om 15:00 moest hij de behuizing af hebben en de reflectie van week 3 zonder dat wij ook maar iets hoeven aan te passen. Indien dit niet het geval was zouden Kjell en ik naar een docent toestappen om een herkansing te pleiten voor Annop. Ook hebben we beroep gedaan op Glenn zijn afwezigheid. We hebben duidelijk gemaakt dat we in het individuele verslag zullen aangeven dat we niet tevreden zijn over zijn houding binnen de groep. Zijn reactie was dat hij vond dat hij wel zijn best had gedaan en zich hier niet in kon vinden. Dit liet me inzien dat hij nog steeds niet beseft wat de gevolgen waren van zijn keuze om thuis te blijven bij de meetings. Ik denk dat Glenn en ik veel verschillen op cognitief niveau. Ik hecht veel waarde aan het vertrouwen op elkaar en zie ook in dat als ik het vertrouwen schaad door me laconiek op te stellen er gevolgen zullen zijn. 
+
+##### Workshop 3D printen
+
+
+Binnen de workshop werd uitgelegd hoe je met een 3D printer moet omgaan. Zo zijn er verschillende 3D programma’s die je kunt gebruiken om een ontwerp te realiseren. Zo kan je bijvoorbeeld bij Tinkercad aan de hand van voorgeprogrammeerde symbolen/vormen eenvoudig een model bouwen. Voor als je gedetailleerder te werk wilt gaan kan je gebruik maken van cura3D. Om te zorgen dat je ontwerp niet instort bij het 3d printen moet je er op letten dat je het zodanig ontwerpt dat het model draagvlaak heeft. Daarnaast is het belangrijk dat de hoeken die je printen niet groter zijn dan 45 graden om stabiliteit te garanderen. 
+
+De printers waarmee wordt gewerkt op het RDM campus werken het beste met PLA filament.
+Voor ongeveer 25 euro kun je kilo PLA kopen, waar je best mee lang mee doet. Voordat je het materiaal gaat gebruiken kun je checken of de PLA nog flexibel genoeg is. Door een klein stukje af te breken kun je al vrij snel zien of de PLA over datum is. Indien het te oud is worden er witte breuklijnen zichtbaar en voelt het broos aan. Het gevolg van het gebruiken van oud materiaal is dat de printer verstopt raakt. Het interessante aan PLA is dat biologisch afbreekbaar is, dus je bent milieubewust bezig. Nadeel is wel dat het niet geschikt is voor langdurige producten, maar alleen voor het maken van prototypes.
+
+We hebben helaas niet zelf iets kunnen printen. Ook door gebrek aan tijd zie ik momenteel geen mogelijkheden om hier de behuizing van ons prototype te maken. Desalniettemin vond ik de workshop erg interessant en ga ik er zeker gebruik van maken in andere projecten. 
+
+##### Aanpassingen prototype
+
+Deze week hebben we gewerkt aan de timer. De druksensor fungeerde momenteel nog als pauzebutton waardoor de timer weer op een bepaalde waarde bleef staan stond zodra de button werd ingedrukt. Echter was ons originele idee om de button te gebruiken om de timer te activeren. Zodoende hebben we daar deze week aangewerkt en is het uiteindelijk gelukt.
+Zodra de student zijn bed uitstapt (de druksensor) begint de timer. Hij eindigt weer zodra het rode lampje begint te knipperen. 
+
+
+	
+
+
+
+
 ## Week 8
 
 #### Reflectie
