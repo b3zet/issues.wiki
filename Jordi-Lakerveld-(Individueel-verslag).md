@@ -337,6 +337,7 @@ De interventie is een reactie op het bericht dat is geplaatst in de CMD-group op
 One way or another: met social media kun je veel bereiken.
 
 > tijdens de interventie is ons verteld dat de opdrachten meer bedoeld zijn als richtlijnen en niet zo zeer een verplichting is om dit vak te kunnen behalen. Zodoende hebben wij onze prioriteiten gesteld en deze week voornamelijk aan het prototype gewerkt.
+
 ## Week 6
 
 #### Reflectie
