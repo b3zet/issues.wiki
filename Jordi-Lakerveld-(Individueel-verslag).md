@@ -329,6 +329,11 @@ Wel ga ik deze opdracht gebruiken voor mijn DesignThis! opdracht, waarbij ik een
 
 > zie teamverslag
 
+##### De interventie
+
+De interventie is een reactie op het bericht dat is geplaatst in de CMD-group op Facebook. Binnen dit bericht werd aangekaart dat er veel onduidelijkheden zijn binnen Ubipsych, wat bij de studenten (inclusief ikzelf) onzekerheid oproept. De reden waarom er voor Social Media is gekozen is omdat de schrijvers emotionele-verbondenheid zochten bij de andere studenten. Het bereik wordt groter en de boodschap wordt verspreid (ook bij irrelevante personen). Dit had als gevolg dat er irritaties van verschillende partijen werden opgewekt op de manier waarop de boodschap werd gebracht. De docenten hadden liever gehad dat er direct contact was gezocht met hun om de problemen aan te kaarten (waar ik me in kan vinden). Sommige hadden dat ook daadwerkelijk gedaan en kregen verschillende input te horen over de aanpak van dit project wat juist meer verwarring veroorzaakte. Wederom speelt inter-menselijke communicatie een probleem zowel bij studenten als docenten. Of ik het eens ben met de manier waarop doet er eigenlijk niet toe, want het resultaat van het bericht is een georganiseerde interventie waarin we ons verhaal konden doen om de onzekerheid weg te nemen. 
+
+
 ## Week 6
 
 #### Reflectie
