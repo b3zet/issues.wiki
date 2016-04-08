@@ -142,7 +142,7 @@ Vrijgezellen Millenials die frequent op een date gaan.
 
 ##### Flows voor de testcase
 
-[Flows](https://drive.google.com/open?id=0B9U5y-narsNnZi1jTEFtUW84OWs)
+![flows](http://i.imgur.com/z0guUB0.jpg)
 
 We hebben besloten om nog geen conclusie te trekken voor de testcase, omdat we eerst de cases willen voorleggen aan de rest van ons team voordat we er mee verder gaan. 
 
