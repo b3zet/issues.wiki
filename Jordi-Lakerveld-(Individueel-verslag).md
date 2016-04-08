@@ -315,7 +315,7 @@ Wat wij mogelijk nu aan ons concept kunnen veranderen is om het concept niet afh
 
 We hebben dit enigszins geprobeerd te realiseren, maar kwamen er niet helemaal uit. Daardoor hebben we besloten om verder te werken aan ons huidige prototype en het concept verder uit te werken zodat we het kunnen tonen op de eindexpositie.
 
-Wel ga ik deze opdracht gebruiken voor mijn DesignThis! opdracht, waarbij ik een mini-drone ga proberen te hacken waarna het moet worden bestuurd vanaf de computer
+Wel ga ik deze opdracht gebruiken voor mijn DesignThis! opdracht, waarbij ik een mini-drone ga proberen te hacken waarna het moet worden bestuurd vanaf de computer. Verder kwamen we op het idee om onze takenplanner te koppelen aan de API-kit van Google Agenda. Ik heb wat research gedaan, maar kwam erachter dat ik te weinig van programmeren weet om dit te realiseren. 
 
 #### Testen
 
