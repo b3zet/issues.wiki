@@ -349,7 +349,7 @@ De aanpak die ik heb gekozen is om te communiceren in wat voor situatie ze Kjell
 
 
 We hebben gekozen voor een acryl behuizing zodat de lampjes goed zichtbaar blijven. Daarnaast hebben we de LED lampjes opnieuw geprogrammeerd zodat het lijkt alsof er een ‘healthbar’ afloopt. We hopen hiermee de druk op de gebruiker meer uit te oefenen.
-Wat ging er goed en wat kan beter?
+##### Wat ging er goed en wat kan beter?
 Het verdelen van de taken was soepel verlopen. Er werden afspraken gemaakt om de opdrachten en bijbehorende reflecties af te ronden. Helaas konden we door omstandigheden geen unanieme deadline stellen, waardoor ieder zijn eigen deadline had aangegeven. Echter, werden ook deze deadlines niet door iedereen aangehouden. In het vervolg zou ik een samenwerkingsovereenkomst willen opstellen waarin staat aangegeven wat de gevolgen zijn indien de afspraken niet worden nagekomen. Hiermee creëer je de mogelijkheid om een deel van het probleem af te kaderen. Uiteindelijk heeft dit voor wat onenigheden veroorzaakt binnen het team, waardoor het vertrouwen in elkaar is afgenomen. Om dit project tot een goed einde te brengen hebben we besloten om de onenigheden op stil te zetten.
 
 
