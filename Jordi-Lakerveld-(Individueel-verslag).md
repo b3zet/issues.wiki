@@ -332,6 +332,27 @@ Wel ga ik deze opdracht gebruiken voor mijn DesignThis! opdracht, waarbij ik een
 ## Week 6
 
 #### Reflectie
+Plan van aanpak.
+
+Om het teamverslag systematisch aan te pakken hebben we de weken onder de teamleden verdeeld.
+* Week 1: Jordi
+*	Week 2: Glenn
+*	Week 3: Annop
+*	Week 5: Kjell
+*	Week 6: Jordi
+*	Week 7: Kjell
+
+De opdrachten zijn gezamenlijk besproken en probeerde het (indien nodig) aan te vullen. Verder hebben we gekeken hoe we ons verder gingen voorbereiden op de eindexpositie. We hadden besloten om in het stadslab een behuizing te maken voor ons prototype. Echter, had Annop besloten om de casing thuis te maken wat een slechte keuze is geweest omdat hij er veel langer over deed dan gepland was. Hierdoor kon hij zich ook niet aan de gestelde deadlines houden en kwam vervolgens niet opdagen bij onze teammeetings. Dit vond ik erg jammer, want juist in de laatste fase van dit project hebben we iedereen hard nodig om het tot een goed einde te brengen. Ook Glenn had besloten om liever thuis aan de reflecties te werken. Dit vond ik geen goed idee, doordat we niet direct ideeën konden uitwisselen en elkaar niet konden aanvullen als dat nodig was. Zodoende zijn Kjell en ik bezig geweest om de leiding te nemen over dit project en het tot een goed eind te brengen. 
+De afwezigheid van twee teamleden heeft me aan het denken gezet. Mijn aanname is dat hun prioriteit bij andere bezigheden ligt en ze niet door hebben dat ze Kjell en mij met nieuwe problemen opzadelen. Dit deed me denken aan een casus voor Design Psychology. Ik ben me gaan afvragen waar het probleem ligt. Moet ik gaan inspelen op hun gevoel zodat ze zich schuldig gaan voelen en beter hun best gaan doen, of is het aankaarten van consequenties voldoende om hun de spreekwoordelijke ‘schop onder de kont’ te geven? 
+
+De aanpak die ik heb gekozen is om te communiceren in wat voor situatie ze Kjell en ik hebben geplaatst. Door hun afwezigheid vond de communicatie plaats via Social Media. Door deze digitale manier van communiceren heb je minder controle over hoe de boodschap wordt geïnterpreteerd. Bepaalde emoties en intonaties gaan verloren bij deze manier van communiceren. De boodschap kwam weliswaar over, maar met een verzwakt signaal. De ruis wordt veroorzaakt doordat je niet direct kunt inspelen op cognitief niveau. De reactie van hun (er overheen praten) veranderde mijn gedrag, waardoor ik afstand ging doen van het probleem en het heb gelaten voor wat het was. Nu ik terug reflecteer besef ik dat zij mijn gedrag eerder hebben gemanipuleerd dan ik dat van hun. Ik denk dat de situatie anders was geweest als ik hun direct (in de fysieke wereld) had kunnen aanspreken. Dit neem ik dan ook mee voor het volgende project waar dit soort problemen voorkomen.  
+
+
+We hebben gekozen voor een acryl behuizing zodat de lampjes goed zichtbaar blijven. Daarnaast hebben we de LED lampjes opnieuw geprogrammeerd zodat het lijkt alsof er een ‘healthbar’ afloopt. We hopen hiermee de druk op de gebruiker meer uit te oefenen.
+Wat ging er goed en wat kan beter?
+Het verdelen van de taken was soepel verlopen. Er werden afspraken gemaakt om de opdrachten en bijbehorende reflecties af te ronden. Helaas konden we door omstandigheden geen unanieme deadline stellen, waardoor ieder zijn eigen deadline had aangegeven. Echter, werden ook deze deadlines niet door iedereen aangehouden. In het vervolg zou ik een samenwerkingsovereenkomst willen opstellen waarin staat aangegeven wat de gevolgen zijn indien de afspraken niet worden nagekomen. Hiermee creëer je de mogelijkheid om een deel van het probleem af te kaderen. Uiteindelijk heeft dit voor wat onenigheden veroorzaakt binnen het team, waardoor het vertrouwen in elkaar is afgenomen. Om dit project tot een goed einde te brengen hebben we besloten om de onenigheden op stil te zetten.
+
+
 
 ## Week 7
 
