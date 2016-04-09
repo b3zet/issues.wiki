@@ -1,0 +1,1 @@
+* [Labjournaal Glenn Diependaal 0872428 Google Docs](https://docs.google.com/document/d/1LgKPnt5Tbl3WAMyNqLhage9KNma8lGTg7dAPQ5xMCtk/pub)
