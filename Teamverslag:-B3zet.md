@@ -1,6 +1,7 @@
 #### Teamleden
 * [Kjell Willemstein 0874575](https://github.com/b3zet/issues/wiki/Kjell)
-* [Glenn Diependaal 0872428]()
+* [Glenn Diependaal 0872428 - Individueel verslag](https://docs.google.com/document/d/1bj3QoKyud2Ha-50XY0oXGN_s2ITYMsrH75_G8ibb_9g/pub)
+* [Glenn Diependaal 0872428 - Labjournaal](https://docs.google.com/document/d/1LgKPnt5Tbl3WAMyNqLhage9KNma8lGTg7dAPQ5xMCtk/pub)
 * Annop
 * [Jordi Lakerveld 0834527](https://github.com/b3zet/issues/wiki/Jordi-Lakerveld-(Individueel-verslag))
 
