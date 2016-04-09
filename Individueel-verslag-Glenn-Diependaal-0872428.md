@@ -1,0 +1,1 @@
+* [Individueel verslag Glenn Diependaal 0872428 Google Docs](https://docs.google.com/document/d/1bj3QoKyud2Ha-50XY0oXGN_s2ITYMsrH75_G8ibb_9g/pub)
