@@ -856,3 +856,18 @@ De workshop zelf is heel interessant geweest. Er werd duidelijk vertelt hoe het 
 Wij hebben deze week ook wat aanpassingen gedaan aan het prototype. De sensor die wij wilde gebruiken om de timer te starten werkte voorheen helaas niet. Voorheen begon de timer namelijk al te lopen, zodra de arduino het programma had ingeladen. Dit hebben wij kunnen veranderen , zodat de druksensor zorgt dat de timer begint. (Als simulatie dat de student zijn bed uitstapt). De timer stopt weer als het rode lampje begint te knipperen!
 
 Wij hebben evenals week 6, de taken verdeeld om het verslag helemaal af te maken en te zorgen dat wij een mooi eindproduct hebben om te kunnen laten zien op de expo. Helaas, weer door omstandigheden en afspraken die niet worden nagekomen, hebben wij wat met deze planning moet schuiven. Het verdelen van de taken en het vertrouwen kunnen geven dat mensen iets afmaken, is een groot punt. Het is daarom voor het gehele team een leerproces geweest. Een verdrag met gevolgen is hier een goede oplossing voor en wij gaan hard ons best doen om een mooi eindproduct neer te zetten. 
+
+#### Week 8
+
+Wij hebben als team een aantal mensen gevraagd om het prototype te komen testen. Door de case en de legenda werd het meteen duidelijk dat het prototype een klok was. Ze wisten niet precies wat het nut was of hoe het werkte, dit moest dus uitgelegd worden. Dan was de volgende vraag: ‘Hoe gaat hij aan?’. Wij hadden op de arduino de druksensor verstopt aan de zijkant en dit was dus niet helemaal duidelijk. 
+
+Er kwamen een aantal punten naar voren die heel interessant zijn om mee te nemen voor de toekomst stappen: Ze gaven aan dat er meer feedback moest komen. Ze reageren sneller op geluid dan op kleine lichtjes. Heel erge reactie op geluid, niet alleen op visuals. Kijk hoe je geluid kan integreren. 
+feedback 2. De huidige categorieen zijn niet duidelijk, als ik geen vrije tijd heb, hoe voeg ik deze dan zelf toe?
+
+Michiel vertelde ons goed na te denken over de eventuele toekomstige stap van ons concept.
+Onze toekomststappen zouden het volgende zijn:
+* Het mobiel maken van de arduino. 
+* Invoegen van sources (gedetailleerde categorieeën & toepassen van api’s) en welke data willen we gebruiken. Concreet maken. 
+* Welke sensoren willen we gebruiken voor elke categorie
+* hoe gaan we dit invoeren bij de arduino.
+
