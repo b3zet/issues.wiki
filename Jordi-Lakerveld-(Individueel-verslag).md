@@ -386,14 +386,6 @@ Deze week hebben we gewerkt aan de timer. De druksensor fungeerde momenteel nog 
 Zodra de student zijn bed uitstapt (de druksensor) begint de timer. Hij eindigt weer zodra het rode lampje begint te knipperen. 
 
 
-	
-
-
-
-
-## Week 8
-
-#### Reflectie
 
 
 
